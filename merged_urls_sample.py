@@ -34,10 +34,5 @@ merged_urls_samlpe=[
     'http://live.metshop.top/huya/11602077?cdn=alicdn',
     'http://tv.zimtv.cn/tv/player/api/huya.php?id=11602077',
     'http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_947_1080P_t10/c58_fast_947_1080P_t10.m3u8?d',
-    'http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8',
-    'http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8',
-    'http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd',
-    'https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd',
-    'http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3',
     'https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYwODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4',
 ]
