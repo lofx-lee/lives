@@ -1,4 +1,4 @@
-## 对不同源地址中的频道名称进行规范统一，主要针对央视、及卫视名称进行规范，后续可针对性对地方频道进行规范
+## 对不同源地址中的频道名称进行规范统一
 
 import re
 import name_dict
@@ -6,6 +6,11 @@ import name_dict
 
 def ch_name_regular(name: str):
     name = name.upper()
+    paid_name = name.removeprefix('CCTV-')
+    if paid_name == '央视文化精品':
+        paid_name = '文化精品'
+    if paid_name in name_dict.paid_channel_names:
+        return paid_name
     cctv_dict = name_dict.cctv_dict #读入需要规范的频道字典
     reg_name = None
 

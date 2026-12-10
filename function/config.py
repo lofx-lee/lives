@@ -1,22 +1,22 @@
 ##配置文件
 
+from name_dict import paid_channel_names
+
 IS_MATCH_TEMPLATE = 1  # 是否匹配模板给定频道
-IS_MATCH_LOCAL_CHS = 0  # 是否对字典中的地方频道进行匹配
 IS_STABILITY_TEST = 1  # 是否对直播地址进行稳定测试
 SORT_BY_V6_OR_V4 = 4  # 根据地址类型排序,IPV6在前值为6，IPV4在前值为4
 DURATION_TIMEOUT = 20  # 对每个url拉流检测时间
 SORT_BY_FPS_OR_SPEED = 'S'  # 白名单按fps、speed、firt_packet_time排序(F/S/T)
-TEST_SAMPLES = ['CCTV-1 综合','天津卫视','河北卫视','凤凰卫视','北京卫视']
+TEST_SAMPLES = ['CCTV-1 综合','天津卫视','河北卫视','凤凰卫视','北京卫视'] + list(paid_channel_names)
 IS_KEEY_ONLY_WHITE_LST = 1  # 稳定性检测完成后，是否只保留白名单地址URLS
 
 
 
 # 较为稳定白名单
 white_lst_stable = [
-    'ali-m-l.cztv.com', # 浙江频道
+    'ali-m-l.cztv.com',
     # 'livestream-bt.nmtv.cn', # 内蒙频道
-    'gxlive.snrtv.com', # 陕西频道
-    # 'tv.pull.hebtv.com', # 河北频道
+    'gxlive.snrtv.com',
     'tencentplay.gztv.com', # 广州频道
     'nlive.zjkgdcs.com:8572', # zjk
     'nlive.zjkgdcs.com:8091', # zjk
@@ -173,10 +173,10 @@ source_urls0 = [
 
 source_urls = [
 
+    'https://raw.githubusercontent.com/lofx-lee/iptv-api/master/output/user_result.txt',
     'https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt',
     'https://iptvindex.com/tv.txt',
     'https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u',
-    ''
     
 
 
