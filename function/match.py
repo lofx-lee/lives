@@ -40,7 +40,7 @@ def match_chs(chs_dict, is_match_local=IS_MATCH_LOCAL_CHS): # 将获取到的直
     local_chs_count = 0
     local_urls_count = 0
     if is_match_local:  # 获取地方台
-        new_cate = '★地方频道★'
+        new_cate = '地方频道'
         logger.info('【开始查询地方频道】'.center(100))
         for cate_f, vls_f in chs_dict.items():
             for name_f, urls_f in vls_f.items():

@@ -33,7 +33,6 @@ def sorted_by_ip_version(chs_dict, white_lst, black_lst=black_lst, is_keey_only_
             matched_urls = []
             urls_v6 = []
             urls_v4 = []
-            idx_white = 1
             idx_v6 = 1
             idx_v4 = 1
             for url in urls:
@@ -60,9 +59,7 @@ def sorted_by_ip_version(chs_dict, white_lst, black_lst=black_lst, is_keey_only_
             for white_keyword in white_lst:
                 for url, matched_keyword in matched_urls:
                     if matched_keyword == white_keyword:
-                        url = f'{url}$A_{idx_white}_[★]'
                         urls_by_white.append(url)
-                        idx_white += 1
 
             sorted_chs_dict[cate][name].extend(urls_by_white)
             if is_keey_only_white_lst:

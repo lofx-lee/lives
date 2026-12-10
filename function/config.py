@@ -253,7 +253,7 @@ mirror_url_lst = [
 
 ]
 
-head_info = {'cate':'★更新日期★',
+head_info = {'cate':'更新日期',
              'tvg-logo':'https://live.fanmingming.cn/tv/之江纪录.png',
              'url':'https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8'}
 
