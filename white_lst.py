@@ -1,27 +1,31 @@
-#  2026-12-10 08:53:10
+#  2026-12-10 13:42:17
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    'ali-xwl.cztv.com',   # SPEED=16.93X
-    'ali-vl.cztv.com',   # SPEED=12.47X
-    'english-livetx.cgtn.com',   # SPEED=10.47X
-    'live.jinchuanrmt.com:90',   # SPEED=8.56X
-    'l.cztvcloud.com',   # SPEED=6.49X
-    'srs.iyb983.cn:443',   # SPEED=6.37X
-    'srs.iyb983.cn',   # SPEED=6.33X
-    'live.zohi.tv',   # SPEED=6.09X
-    'ali-m-l.cztv.com:80',   # SPEED=5.14X
-    '8.138.7.223',   # SPEED=5.02X
-    '8.134.101.151',   # SPEED=4.97X
-    'live.zohi.tv:80',   # SPEED=4.28X
-    'ali-m-l.cztv.com',   # SPEED=3.84X
-    'play1-qk.nmtv.cn',   # SPEED=3.71X
-    '218.84.12.186:8001',   # SPEED=3.68X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=3.48X
-    'live.metshop.top',   # SPEED=3.29X
-    'tencentplay.gztv.com',   # SPEED=3.23X
-    '221.7.175.154:8445',   # SPEED=1.80X
-    'bd-xwl.cztv.com',   # SPEED=1.69X
+    '0472.org',   # SPEED=15.63X
+    'txmov2.a.kwimgs.com',   # SPEED=10.28X
+    'english-livetx.cgtn.com',   # SPEED=9.19X
+    'ali-xwl.cztv.com',   # SPEED=9.17X
+    'live.jinchuanrmt.com:90',   # SPEED=8.76X
+    'ali-vl.cztv.com',   # SPEED=7.19X
+    'ali-m-l.cztv.com',   # SPEED=6.38X
+    'hls-qhmh.lanzhousobey.cn',   # SPEED=6.10X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=5.48X
+    'live.zohi.tv',   # SPEED=5.32X
+    'ali-m-l.cztv.com:80',   # SPEED=5.04X
+    '8.138.7.223',   # SPEED=4.94X
+    'live.zohi.tv:80',   # SPEED=4.87X
+    '8.134.101.151',   # SPEED=4.64X
+    'srs.iyb983.cn',   # SPEED=4.57X
+    'srs.iyb983.cn:443',   # SPEED=4.34X
+    'play1-qk.nmtv.cn',   # SPEED=4.13X
+    'l.cztvcloud.com',   # SPEED=4.08X
+    '120.76.248.139',   # SPEED=3.37X
+    'tencentplay.gztv.com',   # SPEED=3.25X
+    '182.150.115.21:8030',   # SPEED=3.11X
+    '218.84.12.186:8001',   # SPEED=2.86X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=2.28X
+    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.64X
 ]

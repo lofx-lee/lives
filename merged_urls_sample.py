@@ -28,6 +28,7 @@ merged_urls_samlpe=[
     'http://cc.123.rr.kg/163189/fhzw',
     'http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8',
     'http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8',
+    '',
     'https://srs.iyb983.cn:443/video/CYS/index.m3u8',
     'https://srs.iyb983.cn/video/CYS/index.m3u8',
     'http://live.metshop.top/huya/11602077?cdn=alicdn',
