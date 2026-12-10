@@ -50,7 +50,7 @@ def save_chs_as_m3u(chs_dict, file_name='live'):
     path_name = f'{parent_path}/{str(file_name)}.m3u'
     with open(path_name, 'w', encoding='utf-8') as f:
         epg = ','.join(epg_urls)
-        f.write(f'''#EXTM3U x-tvg-url="{epg}'\n''') # 写入EPG地址
+        f.write(f'''#EXTM3U x-tvg-url="{epg}"\n''') # 写入EPG地址
         f.write(f'''#EXTINF:-1 tvg-name="之江纪录" tvg-logo="{mirror_url_lst[0]}https://raw.githubusercontent.com/fanmingming/live/main/tv/之江纪录.png" group-title="{head_info['cate']}",{current_time}\n''')
         f.write(f'{head_info['url']}\n')
 
