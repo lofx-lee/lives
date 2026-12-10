@@ -7,7 +7,6 @@ import logging
 logger = logging.getLogger(__name__)
 
 
-
 # 判别IPV6地址
 def is_v6(url: str):
     return re.search(r'\[[0-9a-fA-F:]+\]',url) is not None
@@ -36,20 +35,23 @@ def sorted_by_ip_version(chs_dict, white_lst, black_lst=black_lst, is_keey_only_
             idx_v6 = 1
             idx_v4 = 1
             for url in urls:
+                if any(black_keyword in url for black_keyword in black_lst):
+                    continue
                 for white_keyword in white_lst:
                     if white_keyword in url:
-                        if not any(black_keyword in url for black_keyword in black_lst):
-                            matched_urls.append((url, white_keyword))
-                            white_count += 1
-                            break
+                        matched_urls.append((url, white_keyword))
+                        white_count += 1
+                        break
                 else:
                     if is_v6(url):
-                        url = f'{url}$C_{idx_v6}_[v6]'
+                        if not (is_keey_only_white_lst and cate == '央视付费频道'):
+                            url = f'{url}$C_{idx_v6}_[v6]'
                         idx_v6 += 1
                         urls_v6.append(url)
                         v6_count += 1
                     else:
-                        url = f'{url}$B_{idx_v4}_[v4]'
+                        if not (is_keey_only_white_lst and cate == '央视付费频道'):
+                            url = f'{url}$B_{idx_v4}_[v4]'
                         idx_v4 += 1
                         urls_v4.append(url)
                         v4_count += 1
@@ -62,7 +64,7 @@ def sorted_by_ip_version(chs_dict, white_lst, black_lst=black_lst, is_keey_only_
                         urls_by_white.append(url)
 
             sorted_chs_dict[cate][name].extend(urls_by_white)
-            if is_keey_only_white_lst:
+            if is_keey_only_white_lst and cate != '央视付费频道':
                 continue
 
             if SORT_BY_V6_OR_V4 == 6:

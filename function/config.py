@@ -173,7 +173,6 @@ source_urls0 = [
 
 source_urls = [
 
-    'https://raw.githubusercontent.com/lofx-lee/iptv-api/master/output/user_result.txt',
     'https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt',
     'https://iptvindex.com/tv.txt',
     'https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u',

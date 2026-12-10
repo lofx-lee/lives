@@ -2,7 +2,6 @@
 
 import re
 import os
-import sys
 
 import requests
 import logging
@@ -51,32 +50,27 @@ def fetch_chs(source_urls_lst: list):
     logger.info('—' * 100)
     logger.info('【开始获取频道资源】'.center(100))
 
-    found_proxy = False
-    for proxy in mirror_url_lst:  # 查找可用代理
-        try:
-            u = f'{proxy}https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u'
-            r = requests.get(u, headers=header, timeout=4)
-            if 200 <= r.status_code < 300:
-                logger.info(f"找到可用代理: {proxy}".center(100))
-                found_proxy = True
-                break
-        except requests.RequestException as e:
-            logger.error(f"使用代理 {proxy} 时出现错误: {e}")
-    if not found_proxy:
-        print("未找到可用代理，程序退出。")
-        sys.exit(1)
-
     for source_url in source_urls_lst:
         if 'http' in source_url:  # 网络直播源
-            if 'github' in source_url:
-                source_url = proxy + source_url
-            try:
-                resp = requests.get(source_url, headers=header, timeout=4)
-                resp.raise_for_status()
-                resp.encoding = 'utf-8'
-                lines = resp.text.split('\n')
-            except requests.exceptions.RequestException as e:
-                logger.error(f"{source_url}请求失败，错误信息: {str(e)}")
+            raw_marker = 'https://raw.githubusercontent.com/'
+            raw_url = source_url[source_url.index(raw_marker):] if raw_marker in source_url else None
+            candidates = list(dict.fromkeys(
+                [raw_url, source_url] + [proxy + raw_url for proxy in mirror_url_lst]
+            )) if raw_url else [source_url]
+            last_error = None
+            for candidate in candidates:
+                try:
+                    resp = requests.get(candidate, headers=header, timeout=4)
+                    resp.raise_for_status()
+                    resp.encoding = 'utf-8'
+                    if '<html' in resp.text[:500].lower():
+                        raise ValueError('received HTML instead of a channel list')
+                    lines = resp.text.split('\n')
+                    break
+                except (requests.exceptions.RequestException, ValueError) as e:
+                    last_error = e
+            else:
+                logger.error(f"{source_url}请求失败，错误信息: {last_error}")
                 continue
         else:  # 本地直播源文件
             with open(source_url, 'r') as file:
