@@ -1,324 +1,294 @@
 更新日期,#genre#
-2026-12-10-15:49,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+2026-12-11-11:30,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 央视频道,#genre#
-CCTV-1 综合,http://iptv.xxika.net:8188/rtp/239.77.0.86:5146
 CCTV-1 综合,http://74.91.26.218:82/live/cctv1hd.m3u8
-CCTV-1 综合,http://hiliu.myds.me:18088/rtp/239.254.96.96:8550
-CCTV-1 综合,http://www.sjwyp.com:4022/rtp/239.254.200.45:8008
-CCTV-1 综合,http://joyznm.i234.me:20000/rtp/239.3.1.129:8008
-CCTV-1 综合,http://vpn.famcloud.top:9878/rtp/239.3.1.129:8008
-CCTV-1 综合,http://emby.xlangnan.cn:10316/rtp/239.254.200.45:8008
-CCTV-1 综合,http://server.juzhijian.com:8822/rtp/239.16.20.1:10010
-CCTV-1 综合,http://www.wjyu.top:4022/rtp/233.18.204.52:5140
-CCTV-1 综合,http://sdray.gicp.net:8822/rtp/239.16.20.1:10010
-CCTV-1 综合,http://0000505.xyz:8888/rtp/239.76.253.151:9000
-CCTV-1 综合,http://nas.lyfkai.cn:19999/rtp/239.254.96.96:8550
-CCTV-1 综合,http://www.rongrong.me:14022/rtp/233.18.204.52:5140
-CCTV-1 综合,http://liuwenxiaokevin.top:14044/rtp/233.18.204.52:5140
-CCTV-1 综合,http://home.amucn.net:8800/rtp/239.49.8.19:9614
-CCTV-1 综合,http://www.huijie5421.cn:8800/rtp/239.49.8.19:9614
 CCTV-1 综合,http://8.134.101.151/cctv1
 CCTV-1 综合,http://8.134.101.151/cctvnews.php?id=cctv1
-CCTV-1 综合,http://esxi.juzhijian.com:8822/rtp/239.16.20.1:10010
-CCTV-1 综合,http://222.169.85.8:9901/tsfile/live/0001_1.m3u8
-CCTV-1 综合,http://222.169.85.8:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-2 财经,http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-1 综合,http://www.huijie5421.cn:8800/rtp/239.49.8.19:9614
+CCTV-1 综合,http://www.sjwyp.com:4022/rtp/239.254.200.45:8008
+CCTV-1 综合,http://iptv.xxika.net:8188/rtp/239.77.0.86:5146
+CCTV-1 综合,http://vpn.famcloud.top:9878/rtp/239.3.1.129:8008
+CCTV-1 综合,http://emby.xlangnan.cn:10316/rtp/239.254.200.45:8008
+CCTV-1 综合,http://home.amucn.net:8800/rtp/239.49.8.19:9614
+CCTV-1 综合,http://www.wjyu.top:4022/rtp/233.18.204.52:5140
+CCTV-1 综合,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.86:5146
+CCTV-1 综合,http://liuwenxiaokevin.top:14044/rtp/233.18.204.52:5140
+CCTV-1 综合,http://server.juzhijian.com:8822/rtp/239.16.20.1:10010
+CCTV-1 综合,http://0000505.xyz:8888/rtp/239.76.253.151:9000
+CCTV-1 综合,http://sdray.gicp.net:8822/rtp/239.16.20.1:10010
+CCTV-1 综合,http://www.rongrong.me:14022/rtp/233.18.204.52:5140
+CCTV-1 综合,http://joyznm.i234.me:20000/rtp/239.3.1.129:8008
+CCTV-1 综合,http://222.240.44.42:12810/newlive/live/hls/1/live.m3u8
+CCTV-2 财经,http://192.151.150.154/live/cctv2hd.m3u8
+CCTV-2 财经,http://104.152.209.49:8181/720p/cctv2.m3u8
 CCTV-2 财经,http://74.91.26.218:82/live/cctv2hd.m3u8
-CCTV-2 财经,http://36.136.38.87:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-2 财经,http://hiliu.myds.me:18088/rtp/239.69.1.102:10250
-CCTV-2 财经,http://www.sjwyp.com:4022/rtp/239.254.200.158:6000
-CCTV-2 财经,http://joyznm.i234.me:20000/rtp/239.3.1.60:8084
-CCTV-2 财经,http://vpn.famcloud.top:9878/rtp/239.3.1.60:8084
-CCTV-2 财经,http://emby.xlangnan.cn:10316/rtp/239.254.200.158:6000
-CCTV-2 财经,http://server.juzhijian.com:8822/rtp/239.16.20.2:10020
-CCTV-2 财经,http://www.wjyu.top:4022/rtp/233.18.204.68:5140
-CCTV-2 财经,http://sdray.gicp.net:8822/rtp/239.16.20.2:10020
-CCTV-2 财经,http://0000505.xyz:8888/rtp/239.76.253.152:9000
-CCTV-2 财经,http://0000505.xyz:8888/rtp/239.76.246.152:1234
-CCTV-2 财经,http://nas.lyfkai.cn:19999/rtp/239.69.1.102:10250
-CCTV-2 财经,http://www.rongrong.me:14022/rtp/233.18.204.68:5140
-CCTV-2 财经,http://liuwenxiaokevin.top:14044/rtp/233.18.204.68:5140
-CCTV-2 财经,http://home.amucn.net:8800/rtp/239.49.8.50:9802
-CCTV-2 财经,http://www.huijie5421.cn:8800/rtp/239.49.8.50:9802
 CCTV-2 财经,http://8.134.101.151/cctv2
 CCTV-2 财经,http://8.134.101.151/cctv2-n
 CCTV-2 财经,http://8.134.101.151/cctv2-1
 CCTV-2 财经,http://8.134.101.151/cctvnews.php?id=cctv2
-CCTV-2 财经,http://esxi.juzhijian.com:8822/rtp/239.16.20.2:10020
-CCTV-2 财经,http://222.169.85.8:9901/tsfile/live/0002_1.m3u8
-CCTV-2 财经,http://222.169.85.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-3 综艺,http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-2 财经,http://www.huijie5421.cn:8800/rtp/239.49.8.50:9802
+CCTV-2 财经,http://www.sjwyp.com:4022/rtp/239.254.200.158:6000
+CCTV-2 财经,http://vpn.famcloud.top:9878/rtp/239.3.1.60:8084
+CCTV-2 财经,http://emby.xlangnan.cn:10316/rtp/239.254.200.158:6000
+CCTV-2 财经,http://home.amucn.net:8800/rtp/239.49.8.50:9802
+CCTV-2 财经,http://www.wjyu.top:4022/rtp/233.18.204.68:5140
+CCTV-2 财经,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.137:5146
+CCTV-2 财经,http://liuwenxiaokevin.top:14044/rtp/233.18.204.68:5140
+CCTV-2 财经,http://server.juzhijian.com:8822/rtp/239.16.20.2:10020
+CCTV-2 财经,http://0000505.xyz:8888/rtp/239.76.253.152:9000
+CCTV-2 财经,http://0000505.xyz:8888/rtp/239.76.246.152:1234
+CCTV-2 财经,http://sdray.gicp.net:8822/rtp/239.16.20.2:10020
+CCTV-2 财经,http://www.rongrong.me:14022/rtp/233.18.204.68:5140
+CCTV-2 财经,http://joyznm.i234.me:20000/rtp/239.3.1.60:8084
+CCTV-2 财经,http://36.136.38.87:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-2 财经,http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV-3 综艺,http://74.91.26.218:82/live/cctv3hd.m3u8
-CCTV-3 综艺,http://hiliu.myds.me:18088/rtp/239.69.1.122:10370
-CCTV-3 综艺,http://www.sjwyp.com:4022/rtp/239.254.201.152:7205
-CCTV-3 综艺,http://joyznm.i234.me:20000/rtp/239.3.1.172:8001
-CCTV-3 综艺,http://vpn.famcloud.top:9878/rtp/239.3.1.172:8001
-CCTV-3 综艺,http://emby.xlangnan.cn:10316/rtp/239.254.201.152:7205
-CCTV-3 综艺,http://server.juzhijian.com:8822/rtp/239.16.20.3:10030
-CCTV-3 综艺,http://www.wjyu.top:4022/rtp/233.18.204.69:5140
-CCTV-3 综艺,http://sdray.gicp.net:8822/rtp/239.16.20.3:10030
-CCTV-3 综艺,http://0000505.xyz:8888/rtp/239.76.253.153:9000
-CCTV-3 综艺,http://0000505.xyz:8888/rtp/239.76.246.153:1234
-CCTV-3 综艺,http://nas.lyfkai.cn:19999/rtp/239.69.1.122:10370
-CCTV-3 综艺,http://www.rongrong.me:14022/rtp/233.18.204.69:5140
-CCTV-3 综艺,http://liuwenxiaokevin.top:14044/rtp/233.18.204.69:5140
-CCTV-3 综艺,http://home.amucn.net:8800/rtp/239.49.8.74:8000
-CCTV-3 综艺,http://www.huijie5421.cn:8800/rtp/239.49.8.74:8000
 CCTV-3 综艺,http://8.134.101.151/cctv3
 CCTV-3 综艺,http://8.134.101.151/cctv3-n
 CCTV-3 综艺,http://8.134.101.151/cctv3-1
-CCTV-3 综艺,http://esxi.juzhijian.com:8822/rtp/239.16.20.3:10030
-CCTV-3 综艺,http://222.169.85.8:9901/tsfile/live/0003_1.m3u8
-CCTV-3 综艺,http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-4 中文国际,https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-CCTV-4 中文国际,http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-3 综艺,http://www.huijie5421.cn:8800/rtp/239.49.8.74:8000
+CCTV-3 综艺,http://www.sjwyp.com:4022/rtp/239.254.201.152:7205
+CCTV-3 综艺,http://vpn.famcloud.top:9878/rtp/239.3.1.172:8001
+CCTV-3 综艺,http://emby.xlangnan.cn:10316/rtp/239.254.201.152:7205
+CCTV-3 综艺,http://home.amucn.net:8800/rtp/239.49.8.74:8000
+CCTV-3 综艺,http://www.wjyu.top:4022/rtp/233.18.204.69:5140
+CCTV-3 综艺,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.169:5146
+CCTV-3 综艺,http://liuwenxiaokevin.top:14044/rtp/233.18.204.69:5140
+CCTV-3 综艺,http://server.juzhijian.com:8822/rtp/239.16.20.3:10030
+CCTV-3 综艺,http://0000505.xyz:8888/rtp/239.76.253.153:9000
+CCTV-3 综艺,http://0000505.xyz:8888/rtp/239.76.246.153:1234
+CCTV-3 综艺,http://sdray.gicp.net:8822/rtp/239.16.20.3:10030
+CCTV-3 综艺,http://www.rongrong.me:14022/rtp/233.18.204.69:5140
+CCTV-3 综艺,http://joyznm.i234.me:20000/rtp/239.3.1.172:8001
+CCTV-3 综艺,http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-4 中文国际,http://192.151.150.154/live/cctv4k.m3u8
+CCTV-4 中文国际,http://192.151.150.154/live/cctv4hd.m3u8
+CCTV-4 中文国际,http://104.152.209.49:8181/720p/cctv4.m3u8
 CCTV-4 中文国际,http://74.91.26.218:82/live/cctv4hd.m3u8
-CCTV-4 中文国际,http://hiliu.myds.me:18088/rtp/239.69.1.138:10466
-CCTV-4 中文国际,http://www.sjwyp.com:4022/rtp/239.254.200.190:6307
-CCTV-4 中文国际,http://home.scanflove.com:7788/rtp/235.254.198.183:7980
-CCTV-4 中文国际,http://joyznm.i234.me:20000/rtp/239.3.1.105:8092
-CCTV-4 中文国际,http://vpn.famcloud.top:9878/rtp/239.3.1.105:8092
-CCTV-4 中文国际,http://emby.xlangnan.cn:10316/rtp/239.254.200.190:6307
-CCTV-4 中文国际,http://server.juzhijian.com:8822/rtp/239.16.20.4:10040
-CCTV-4 中文国际,http://www.wjyu.top:4022/rtp/233.18.204.70:5140
-CCTV-4 中文国际,http://sdray.gicp.net:8822/rtp/239.16.20.4:10040
-CCTV-4 中文国际,http://0000505.xyz:8888/rtp/239.76.245.195:1234
-CCTV-4 中文国际,http://0000505.xyz:8888/rtp/239.76.246.154:1234
-CCTV-4 中文国际,http://0000505.xyz:8888/rtp/239.76.253.154:9000
-CCTV-4 中文国际,http://nas.lyfkai.cn:19999/rtp/239.69.1.138:10466
-CCTV-4 中文国际,http://liuwenxiaokevin.top:14044/rtp/233.18.204.70:5140
-CCTV-4 中文国际,http://home.amucn.net:8800/rtp/239.49.8.51:9806
-CCTV-4 中文国际,http://www.huijie5421.cn:8800/rtp/239.49.8.51:9806
 CCTV-4 中文国际,http://8.134.101.151/cctv4
 CCTV-4 中文国际,http://8.134.101.151/cctv4-m
 CCTV-4 中文国际,http://8.134.101.151/cctv4o
 CCTV-4 中文国际,http://8.134.101.151/cctv4m
 CCTV-4 中文国际,http://8.134.101.151/cctv4-n
 CCTV-4 中文国际,http://8.134.101.151/cctvnews.php?id=cctv4
-CCTV-4 中文国际,http://esxi.juzhijian.com:8822/rtp/239.16.20.4:10040
-CCTV-5 体育,http://hiliu.myds.me:18088/rtp/239.69.1.123:10376
-CCTV-5 体育,http://www.sjwyp.com:4022/rtp/239.254.201.153:7206
-CCTV-5 体育,http://home.scanflove.com:7788/rtp/235.254.198.54:1492
-CCTV-5 体育,http://joyznm.i234.me:20000/rtp/239.3.1.173:8001
-CCTV-5 体育,http://vpn.famcloud.top:9878/rtp/239.3.1.173:8001
-CCTV-5 体育,http://emby.xlangnan.cn:10316/rtp/239.254.201.153:7206
-CCTV-5 体育,http://server.juzhijian.com:8822/rtp/239.16.20.53:10530
-CCTV-5 体育,http://www.wjyu.top:4022/rtp/233.18.204.71:5140
-CCTV-5 体育,http://sdray.gicp.net:8822/rtp/239.16.20.53:10530
-CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.253.155:9000
-CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.246.155:1234
-CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.254.214:9000
-CCTV-5 体育,http://nas.lyfkai.cn:19999/rtp/239.69.1.123:10376
-CCTV-5 体育,http://liuwenxiaokevin.top:14044/rtp/233.18.204.71:5140
-CCTV-5 体育,http://home.amucn.net:8800/rtp/239.49.8.75:8000
-CCTV-5 体育,http://www.huijie5421.cn:8800/rtp/239.49.8.75:8000
+CCTV-4 中文国际,http://www.huijie5421.cn:8800/rtp/239.49.8.51:9806
+CCTV-4 中文国际,https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+CCTV-4 中文国际,http://www.sjwyp.com:4022/rtp/239.254.200.190:6307
+CCTV-4 中文国际,http://vpn.famcloud.top:9878/rtp/239.3.1.105:8092
+CCTV-4 中文国际,http://www.yyf1991.top:9999/rtp/233.18.204.70:5140
+CCTV-4 中文国际,http://emby.xlangnan.cn:10316/rtp/239.254.200.190:6307
+CCTV-4 中文国际,http://home.amucn.net:8800/rtp/239.49.8.51:9806
+CCTV-4 中文国际,http://www.wjyu.top:4022/rtp/233.18.204.70:5140
+CCTV-4 中文国际,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.78:5146
+CCTV-4 中文国际,http://liuwenxiaokevin.top:14044/rtp/233.18.204.70:5140
+CCTV-4 中文国际,http://server.juzhijian.com:8822/rtp/239.16.20.4:10040
+CCTV-4 中文国际,http://0000505.xyz:8888/rtp/239.76.245.195:1234
+CCTV-4 中文国际,http://0000505.xyz:8888/rtp/239.76.246.154:1234
+CCTV-4 中文国际,http://0000505.xyz:8888/rtp/239.76.253.154:9000
+CCTV-4 中文国际,http://sdray.gicp.net:8822/rtp/239.16.20.4:10040
+CCTV-4 中文国际,http://home.scanflove.com:7788/rtp/235.254.198.183:7980
+CCTV-4 中文国际,http://joyznm.i234.me:20000/rtp/239.3.1.105:8092
+CCTV-4 中文国际,http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-5 体育,http://104.152.209.49:8181/720p/cctv5.m3u8
+CCTV-5 体育,http://104.152.209.49:8181/720p/cctv5p.m3u8
 CCTV-5 体育,http://8.134.101.151/cctv5
 CCTV-5 体育,http://8.134.101.151/cctv5-m
 CCTV-5 体育,http://8.134.101.151/cctv5-n
-CCTV-5 体育,http://esxi.juzhijian.com:8822/rtp/239.16.20.53:10530
-CCTV-5 体育,http://222.169.85.8:9901/tsfile/live/0005_1.m3u8
-CCTV-5+ 体育赛事,http://iptv.xxika.net:8188/rtp/239.77.0.87:5146
-CCTV-5+ 体育赛事,http://hiliu.myds.me:18088/rtp/239.254.96.234:9484
+CCTV-5 体育,http://www.huijie5421.cn:8800/rtp/239.49.8.75:8000
+CCTV-5 体育,http://www.sjwyp.com:4022/rtp/239.254.201.153:7206
+CCTV-5 体育,http://vpn.famcloud.top:9878/rtp/239.3.1.173:8001
+CCTV-5 体育,http://www.yyf1991.top:9999/rtp/233.18.204.71:5140
+CCTV-5 体育,http://emby.xlangnan.cn:10316/rtp/239.254.201.153:7206
+CCTV-5 体育,http://home.amucn.net:8800/rtp/239.49.8.75:8000
+CCTV-5 体育,http://www.wjyu.top:4022/rtp/233.18.204.71:5140
+CCTV-5 体育,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.170:5146
+CCTV-5 体育,http://liuwenxiaokevin.top:14044/rtp/233.18.204.71:5140
+CCTV-5 体育,http://server.juzhijian.com:8822/rtp/239.16.20.53:10530
+CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.253.155:9000
+CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.246.155:1234
+CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.254.214:9000
+CCTV-5 体育,http://sdray.gicp.net:8822/rtp/239.16.20.53:10530
+CCTV-5 体育,http://home.scanflove.com:7788/rtp/235.254.198.54:1492
+CCTV-5 体育,http://joyznm.i234.me:20000/rtp/239.3.1.173:8001
+CCTV-5+ 体育赛事,http://8.134.101.151/cctv5p
+CCTV-5+ 体育赛事,http://www.huijie5421.cn:8800/rtp/239.49.8.18:9610
 CCTV-5+ 体育赛事,http://www.taoli.website:23234/rtp/239.3.1.130:8004
 CCTV-5+ 体育赛事,http://www.sjwyp.com:4022/rtp/239.254.200.46:8004
-CCTV-5+ 体育赛事,http://home.scanflove.com:7788/rtp/235.254.198.122:1764
-CCTV-5+ 体育赛事,http://joyznm.i234.me:20000/rtp/239.3.1.130:8004
+CCTV-5+ 体育赛事,http://iptv.xxika.net:8188/rtp/239.77.0.87:5146
 CCTV-5+ 体育赛事,http://vpn.famcloud.top:9878/rtp/239.3.1.130:8004
+CCTV-5+ 体育赛事,http://www.yyf1991.top:9999/rtp/233.18.204.67:5140
 CCTV-5+ 体育赛事,http://emby.xlangnan.cn:10316/rtp/239.254.200.46:8004
-CCTV-5+ 体育赛事,http://server.juzhijian.com:8822/rtp/239.16.20.5:10050
-CCTV-5+ 体育赛事,http://www.wjyu.top:4022/rtp/233.18.204.67:5140
-CCTV-5+ 体育赛事,http://sdray.gicp.net:8822/rtp/239.16.20.5:10050
 CCTV-5+ 体育赛事,http://yanshifen.top:8889/rtp/239.77.0.87:5146
+CCTV-5+ 体育赛事,http://home.amucn.net:8800/rtp/239.49.8.18:9610
+CCTV-5+ 体育赛事,http://www.wjyu.top:4022/rtp/233.18.204.67:5140
+CCTV-5+ 体育赛事,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.87:5146
+CCTV-5+ 体育赛事,http://liuwenxiaokevin.top:14044/rtp/233.18.204.67:5140
+CCTV-5+ 体育赛事,http://server.juzhijian.com:8822/rtp/239.16.20.5:10050
 CCTV-5+ 体育赛事,http://0000505.xyz:8888/rtp/239.76.246.168:1234
 CCTV-5+ 体育赛事,http://0000505.xyz:8888/rtp/239.76.254.215:9000
-CCTV-5+ 体育赛事,http://nas.lyfkai.cn:19999/rtp/239.254.96.234:9484
+CCTV-5+ 体育赛事,http://sdray.gicp.net:8822/rtp/239.16.20.5:10050
 CCTV-5+ 体育赛事,http://www.rongrong.me:14022/rtp/233.18.204.67:5140
-CCTV-5+ 体育赛事,http://liuwenxiaokevin.top:14044/rtp/233.18.204.67:5140
-CCTV-5+ 体育赛事,http://home.amucn.net:8800/rtp/239.49.8.18:9610
-CCTV-5+ 体育赛事,http://www.huijie5421.cn:8800/rtp/239.49.8.18:9610
-CCTV-5+ 体育赛事,http://8.134.101.151/cctv5p
-CCTV-5+ 体育赛事,http://esxi.juzhijian.com:8822/rtp/239.16.20.5:10050
-CCTV-5+ 体育赛事,http://222.169.85.8:9901/tsfile/live/0116_1.m3u8
+CCTV-5+ 体育赛事,http://home.scanflove.com:7788/rtp/235.254.198.122:1764
+CCTV-5+ 体育赛事,http://joyznm.i234.me:20000/rtp/239.3.1.130:8004
+CCTV-6 电影,http://192.151.150.154/live/cctv6hd.m3u8
+CCTV-6 电影,http://104.152.209.49:8181/720p/cctv6.m3u8
 CCTV-6 电影,http://74.91.26.218:82/live/cctv6hd.m3u8
-CCTV-6 电影,http://hiliu.myds.me:18088/rtp/239.69.1.124:10382
-CCTV-6 电影,http://www.sjwyp.com:4022/rtp/239.254.201.154:7207
-CCTV-6 电影,http://joyznm.i234.me:20000/rtp/239.3.1.174:8001
-CCTV-6 电影,http://vpn.famcloud.top:9878/rtp/239.3.1.174:8001
-CCTV-6 电影,http://emby.xlangnan.cn:10316/rtp/239.254.201.154:7207
-CCTV-6 电影,http://server.juzhijian.com:8822/rtp/239.16.20.6:10060
-CCTV-6 电影,http://www.wjyu.top:4022/rtp/233.18.204.72:5140
-CCTV-6 电影,http://sdray.gicp.net:8822/rtp/239.16.20.6:10060
-CCTV-6 电影,http://0000505.xyz:8888/rtp/239.76.253.156:9000
-CCTV-6 电影,http://0000505.xyz:8888/rtp/239.76.246.156:1234
-CCTV-6 电影,http://nas.lyfkai.cn:19999/rtp/239.69.1.124:10382
-CCTV-6 电影,http://www.rongrong.me:14022/rtp/233.18.204.72:5140
-CCTV-6 电影,http://liuwenxiaokevin.top:14044/rtp/233.18.204.72:5140
-CCTV-6 电影,http://home.amucn.net:8800/rtp/239.49.8.76:8000
-CCTV-6 电影,http://www.huijie5421.cn:8800/rtp/239.49.8.76:8000
 CCTV-6 电影,http://8.134.101.151/cctv6
 CCTV-6 电影,http://8.134.101.151/cctv6-m
 CCTV-6 电影,http://8.134.101.151/cctv6-n
-CCTV-6 电影,http://esxi.juzhijian.com:8822/rtp/239.16.20.6:10060
-CCTV-6 电影,http://222.169.85.8:9901/tsfile/live/0006_1.m3u8
-CCTV-7 国防军事,http://iptv.xxika.net:8188/rtp/239.77.0.138:5146
+CCTV-6 电影,http://www.huijie5421.cn:8800/rtp/239.49.8.76:8000
+CCTV-6 电影,http://www.sjwyp.com:4022/rtp/239.254.201.154:7207
+CCTV-6 电影,http://vpn.famcloud.top:9878/rtp/239.3.1.174:8001
+CCTV-6 电影,http://www.yyf1991.top:9999/rtp/233.18.204.72:5140
+CCTV-6 电影,http://emby.xlangnan.cn:10316/rtp/239.254.201.154:7207
+CCTV-6 电影,http://home.amucn.net:8800/rtp/239.49.8.76:8000
+CCTV-6 电影,http://www.wjyu.top:4022/rtp/233.18.204.72:5140
+CCTV-6 电影,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.171:5146
+CCTV-6 电影,http://liuwenxiaokevin.top:14044/rtp/233.18.204.72:5140
+CCTV-6 电影,http://server.juzhijian.com:8822/rtp/239.16.20.6:10060
+CCTV-6 电影,http://0000505.xyz:8888/rtp/239.76.253.156:9000
+CCTV-6 电影,http://0000505.xyz:8888/rtp/239.76.246.156:1234
+CCTV-6 电影,http://sdray.gicp.net:8822/rtp/239.16.20.6:10060
+CCTV-6 电影,http://www.rongrong.me:14022/rtp/233.18.204.72:5140
+CCTV-6 电影,http://joyznm.i234.me:20000/rtp/239.3.1.174:8001
+CCTV-7 国防军事,http://192.151.150.154/live/cctv7hd.m3u8
+CCTV-7 国防军事,http://104.152.209.49:8181/720p/cctv7.m3u8
 CCTV-7 国防军事,http://74.91.26.218:82/live/cctv7hd.m3u8
-CCTV-7 国防军事,http://hiliu.myds.me:18088/rtp/239.69.1.103:10256
-CCTV-7 国防军事,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv7_1_td.m3u8
-CCTV-7 国防军事,http://www.sjwyp.com:4022/rtp/239.254.200.159:6000
-CCTV-7 国防军事,http://home.scanflove.com:7788/rtp/235.254.198.56:1500
-CCTV-7 国防军事,http://joyznm.i234.me:20000/rtp/239.3.1.61:8104
-CCTV-7 国防军事,http://vpn.famcloud.top:9878/rtp/239.3.1.61:8104
-CCTV-7 国防军事,http://emby.xlangnan.cn:10316/rtp/239.254.200.159:6000
-CCTV-7 国防军事,http://server.juzhijian.com:8822/rtp/239.16.20.51:10510
-CCTV-7 国防军事,http://www.wjyu.top:4022/rtp/233.18.204.73:5140
-CCTV-7 国防军事,http://sdray.gicp.net:8822/rtp/239.16.20.51:10510
-CCTV-7 国防军事,http://0000505.xyz:8888/rtp/239.76.253.157:9000
-CCTV-7 国防军事,http://0000505.xyz:8888/rtp/239.76.246.157:1234
-CCTV-7 国防军事,http://nas.lyfkai.cn:19999/rtp/239.69.1.103:10256
-CCTV-7 国防军事,http://www.rongrong.me:14022/rtp/233.18.204.73:5140
-CCTV-7 国防军事,http://liuwenxiaokevin.top:14044/rtp/233.18.204.73:5140
-CCTV-7 国防军事,http://home.amucn.net:8800/rtp/239.49.0.126:8000
-CCTV-7 国防军事,http://www.huijie5421.cn:8800/rtp/239.49.0.126:8000
 CCTV-7 国防军事,http://8.134.101.151/cctv7
 CCTV-7 国防军事,http://8.134.101.151/cctv7-m
 CCTV-7 国防军事,http://8.134.101.151/cctv7-n
 CCTV-7 国防军事,http://8.134.101.151/cctvnews.php?id=cctv7
-CCTV-7 国防军事,http://esxi.juzhijian.com:8822/rtp/239.16.20.51:10510
+CCTV-7 国防军事,http://www.huijie5421.cn:8800/rtp/239.49.0.126:8000
+CCTV-7 国防军事,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv7_1_td.m3u8
+CCTV-7 国防军事,http://www.sjwyp.com:4022/rtp/239.254.200.159:6000
+CCTV-7 国防军事,http://iptv.xxika.net:8188/rtp/239.77.0.138:5146
+CCTV-7 国防军事,http://vpn.famcloud.top:9878/rtp/239.3.1.61:8104
+CCTV-7 国防军事,http://emby.xlangnan.cn:10316/rtp/239.254.200.159:6000
+CCTV-7 国防军事,http://home.amucn.net:8800/rtp/239.49.0.126:8000
+CCTV-7 国防军事,http://www.wjyu.top:4022/rtp/233.18.204.73:5140
+CCTV-7 国防军事,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.138:5146
+CCTV-7 国防军事,http://liuwenxiaokevin.top:14044/rtp/233.18.204.73:5140
+CCTV-7 国防军事,http://server.juzhijian.com:8822/rtp/239.16.20.51:10510
+CCTV-7 国防军事,http://0000505.xyz:8888/rtp/239.76.253.157:9000
+CCTV-7 国防军事,http://0000505.xyz:8888/rtp/239.76.246.157:1234
+CCTV-7 国防军事,http://sdray.gicp.net:8822/rtp/239.16.20.51:10510
+CCTV-7 国防军事,http://www.rongrong.me:14022/rtp/233.18.204.73:5140
+CCTV-7 国防军事,http://home.scanflove.com:7788/rtp/235.254.198.56:1500
+CCTV-7 国防军事,http://joyznm.i234.me:20000/rtp/239.3.1.61:8104
+CCTV-8 电视剧,http://192.151.150.154/live/cctv8k.m3u8
+CCTV-8 电视剧,http://104.152.209.49:8181/720p/cctv8.m3u8
 CCTV-8 电视剧,http://74.91.26.218:82/live/cctv8hd.m3u8
-CCTV-8 电视剧,http://hiliu.myds.me:18088/rtp/239.69.1.125:10388
-CCTV-8 电视剧,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?BR=hd
-CCTV-8 电视剧,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv8_1_hd.m3u8
-CCTV-8 电视剧,http://www.sjwyp.com:4022/rtp/239.254.201.155:7208
-CCTV-8 电视剧,http://joyznm.i234.me:20000/rtp/239.3.1.175:8001
-CCTV-8 电视剧,http://vpn.famcloud.top:9878/rtp/239.3.1.175:8001
-CCTV-8 电视剧,http://emby.xlangnan.cn:10316/rtp/239.254.201.155:7208
-CCTV-8 电视剧,http://server.juzhijian.com:8822/rtp/239.16.20.8:10080
-CCTV-8 电视剧,http://www.wjyu.top:4022/rtp/233.18.204.74:5140
-CCTV-8 电视剧,http://sdray.gicp.net:8822/rtp/239.16.20.8:10080
-CCTV-8 电视剧,http://0000505.xyz:8888/rtp/239.76.253.158:9000
-CCTV-8 电视剧,http://0000505.xyz:8888/rtp/239.76.246.158:1234
-CCTV-8 电视剧,http://nas.lyfkai.cn:19999/rtp/239.69.1.125:10388
-CCTV-8 电视剧,http://www.rongrong.me:14022/rtp/233.18.204.74:5140
-CCTV-8 电视剧,http://liuwenxiaokevin.top:14044/rtp/233.18.204.74:5140
-CCTV-8 电视剧,http://home.amucn.net:8800/rtp/239.49.8.77:8000
-CCTV-8 电视剧,http://www.huijie5421.cn:8800/rtp/239.49.8.77:8000
 CCTV-8 电视剧,http://8.134.101.151/cctv8
 CCTV-8 电视剧,http://8.134.101.151/cctv8-m
 CCTV-8 电视剧,http://8.134.101.151/cctv8-n
-CCTV-8 电视剧,http://esxi.juzhijian.com:8822/rtp/239.16.20.8:10080
-CCTV-8 电视剧,http://222.169.85.8:9901/tsfile/live/0008_1.m3u8
-CCTV-9 纪录,http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-8 电视剧,http://www.huijie5421.cn:8800/rtp/239.49.8.77:8000
+CCTV-8 电视剧,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?BR=hd
+CCTV-8 电视剧,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv8_1_hd.m3u8
+CCTV-8 电视剧,http://www.sjwyp.com:4022/rtp/239.254.201.155:7208
+CCTV-8 电视剧,http://vpn.famcloud.top:9878/rtp/239.3.1.175:8001
+CCTV-8 电视剧,http://www.yyf1991.top:9999/rtp/233.18.204.74:5140
+CCTV-8 电视剧,http://emby.xlangnan.cn:10316/rtp/239.254.201.155:7208
+CCTV-8 电视剧,http://home.amucn.net:8800/rtp/239.49.8.77:8000
+CCTV-8 电视剧,http://www.wjyu.top:4022/rtp/233.18.204.74:5140
+CCTV-8 电视剧,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.172:5146
+CCTV-8 电视剧,http://liuwenxiaokevin.top:14044/rtp/233.18.204.74:5140
+CCTV-8 电视剧,http://server.juzhijian.com:8822/rtp/239.16.20.8:10080
+CCTV-8 电视剧,http://0000505.xyz:8888/rtp/239.76.253.158:9000
+CCTV-8 电视剧,http://0000505.xyz:8888/rtp/239.76.246.158:1234
+CCTV-8 电视剧,http://sdray.gicp.net:8822/rtp/239.16.20.8:10080
+CCTV-8 电视剧,http://www.rongrong.me:14022/rtp/233.18.204.74:5140
+CCTV-8 电视剧,http://joyznm.i234.me:20000/rtp/239.3.1.175:8001
+CCTV-9 纪录,http://192.151.150.154/live/cctv9hd.m3u8
+CCTV-9 纪录,http://104.152.209.49:8181/720p/cctv9.m3u8
 CCTV-9 纪录,http://74.91.26.218:82/live/cctv9hd.m3u8
-CCTV-9 纪录,http://hiliu.myds.me:18088/rtp/239.69.1.104:10262
-CCTV-9 纪录,http://www.sjwyp.com:4022/rtp/239.254.200.59:8112
-CCTV-9 纪录,http://joyznm.i234.me:20000/rtp/239.3.1.62:8112
-CCTV-9 纪录,http://vpn.famcloud.top:9878/rtp/239.3.1.62:8112
-CCTV-9 纪录,http://emby.xlangnan.cn:10316/rtp/239.254.200.59:8112
-CCTV-9 纪录,http://server.juzhijian.com:8822/rtp/239.16.20.9:10090
-CCTV-9 纪录,http://www.wjyu.top:4022/rtp/233.18.204.75:5140
-CCTV-9 纪录,http://sdray.gicp.net:8822/rtp/239.16.20.9:10090
-CCTV-9 纪录,http://0000505.xyz:8888/rtp/239.76.246.159:1234
-CCTV-9 纪录,http://0000505.xyz:8888/rtp/239.76.253.159:9000
-CCTV-9 纪录,http://nas.lyfkai.cn:19999/rtp/239.69.1.104:10262
-CCTV-9 纪录,http://www.rongrong.me:14022/rtp/233.18.204.75:5140
-CCTV-9 纪录,http://liuwenxiaokevin.top:14044/rtp/233.18.204.75:5140
-CCTV-9 纪录,http://home.amucn.net:8800/rtp/239.49.8.53:9814
-CCTV-9 纪录,http://www.huijie5421.cn:8800/rtp/239.49.8.53:9814
 CCTV-9 纪录,http://8.134.101.151/cctv9
 CCTV-9 纪录,http://8.134.101.151/cctv9-m
 CCTV-9 纪录,http://8.134.101.151/cctv9-n
 CCTV-9 纪录,http://8.134.101.151/cctvnews.php?id=cctv9
-CCTV-9 纪录,http://esxi.juzhijian.com:8822/rtp/239.16.20.9:10090
-CCTV-9 纪录,http://222.169.85.8:9901/tsfile/live/0009_1.m3u8
+CCTV-9 纪录,http://www.huijie5421.cn:8800/rtp/239.49.8.53:9814
+CCTV-9 纪录,http://www.sjwyp.com:4022/rtp/239.254.200.59:8112
+CCTV-9 纪录,http://vpn.famcloud.top:9878/rtp/239.3.1.62:8112
+CCTV-9 纪录,http://emby.xlangnan.cn:10316/rtp/239.254.200.59:8112
+CCTV-9 纪录,http://home.amucn.net:8800/rtp/239.49.8.53:9814
+CCTV-9 纪录,http://www.wjyu.top:4022/rtp/233.18.204.75:5140
+CCTV-9 纪录,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.135:5146
+CCTV-9 纪录,http://liuwenxiaokevin.top:14044/rtp/233.18.204.75:5140
+CCTV-9 纪录,http://server.juzhijian.com:8822/rtp/239.16.20.9:10090
+CCTV-9 纪录,http://0000505.xyz:8888/rtp/239.76.246.159:1234
+CCTV-9 纪录,http://0000505.xyz:8888/rtp/239.76.253.159:9000
+CCTV-9 纪录,http://sdray.gicp.net:8822/rtp/239.16.20.9:10090
+CCTV-9 纪录,http://www.rongrong.me:14022/rtp/233.18.204.75:5140
+CCTV-9 纪录,http://joyznm.i234.me:20000/rtp/239.3.1.62:8112
+CCTV-9 纪录,http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-10 科教,http://192.151.150.154/live/cctv10hd.m3u8
 CCTV-10 科教,http://74.91.26.218:82/live/cctv10hd.m3u8
-CCTV-10 科教,http://hiliu.myds.me:18088/rtp/239.69.1.105:10268
-CCTV-10 科教,http://www.sjwyp.com:4022/rtp/239.254.200.160:6000
-CCTV-10 科教,http://home.scanflove.com:7788/rtp/235.254.198.59:1512
-CCTV-10 科教,http://joyznm.i234.me:20000/rtp/239.3.1.63:8116
-CCTV-10 科教,http://vpn.famcloud.top:9878/rtp/239.3.1.63:8116
-CCTV-10 科教,http://emby.xlangnan.cn:10316/rtp/239.254.200.160:6000
-CCTV-10 科教,http://server.juzhijian.com:8822/rtp/239.16.20.10:10100
-CCTV-10 科教,http://www.wjyu.top:4022/rtp/233.18.204.76:5140
-CCTV-10 科教,http://sdray.gicp.net:8822/rtp/239.16.20.10:10100
-CCTV-10 科教,http://0000505.xyz:8888/rtp/239.76.253.160:9000
-CCTV-10 科教,http://0000505.xyz:8888/rtp/239.76.246.160:1234
-CCTV-10 科教,http://nas.lyfkai.cn:19999/rtp/239.69.1.105:10268
-CCTV-10 科教,http://www.rongrong.me:14022/rtp/233.18.204.76:5140
-CCTV-10 科教,http://liuwenxiaokevin.top:14044/rtp/233.18.204.76:5140
-CCTV-10 科教,http://home.amucn.net:8800/rtp/239.49.8.54:9818
-CCTV-10 科教,http://www.huijie5421.cn:8800/rtp/239.49.8.54:9818
 CCTV-10 科教,http://8.134.101.151/cctv10
 CCTV-10 科教,http://8.134.101.151/cctv10-m
 CCTV-10 科教,http://8.134.101.151/cctv10-n
 CCTV-10 科教,http://8.134.101.151/cctvnews.php?id=cctv10
-CCTV-10 科教,http://esxi.juzhijian.com:8822/rtp/239.16.20.10:10100
-CCTV-10 科教,http://222.169.85.8:9901/tsfile/live/0010_1.m3u8
-CCTV-11 戏曲,http://iptv.xxika.net:8188/rtp/239.77.1.108:5146
+CCTV-10 科教,http://www.huijie5421.cn:8800/rtp/239.49.8.54:9818
+CCTV-10 科教,http://www.sjwyp.com:4022/rtp/239.254.200.160:6000
+CCTV-10 科教,http://vpn.famcloud.top:9878/rtp/239.3.1.63:8116
+CCTV-10 科教,http://www.yyf1991.top:9999/rtp/233.18.204.76:5140
+CCTV-10 科教,http://emby.xlangnan.cn:10316/rtp/239.254.200.160:6000
+CCTV-10 科教,http://home.amucn.net:8800/rtp/239.49.8.54:9818
+CCTV-10 科教,http://www.wjyu.top:4022/rtp/233.18.204.76:5140
+CCTV-10 科教,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.134:5146
+CCTV-10 科教,http://liuwenxiaokevin.top:14044/rtp/233.18.204.76:5140
+CCTV-10 科教,http://server.juzhijian.com:8822/rtp/239.16.20.10:10100
+CCTV-10 科教,http://0000505.xyz:8888/rtp/239.76.253.160:9000
+CCTV-10 科教,http://0000505.xyz:8888/rtp/239.76.246.160:1234
+CCTV-10 科教,http://sdray.gicp.net:8822/rtp/239.16.20.10:10100
+CCTV-10 科教,http://www.rongrong.me:14022/rtp/233.18.204.76:5140
+CCTV-10 科教,http://home.scanflove.com:7788/rtp/235.254.198.59:1512
+CCTV-10 科教,http://joyznm.i234.me:20000/rtp/239.3.1.63:8116
+CCTV-11 戏曲,http://192.151.150.154/live/cctv11hd.m3u8
+CCTV-11 戏曲,http://104.152.209.49:8181/720p/cctv11.m3u8
 CCTV-11 戏曲,http://74.91.26.218:82/live/cctv11hd.m3u8
-CCTV-11 戏曲,http://hiliu.myds.me:18088/rtp/239.69.1.154:10560
-CCTV-11 戏曲,http://www.sjwyp.com:4022/rtp/239.254.201.123:8120
-CCTV-11 戏曲,http://home.scanflove.com:7788/rtp/235.254.198.7:1304
-CCTV-11 戏曲,http://joyznm.i234.me:20000/rtp/239.3.1.152:8120
-CCTV-11 戏曲,http://vpn.famcloud.top:9878/rtp/239.3.1.152:8120
-CCTV-11 戏曲,http://emby.xlangnan.cn:10316/rtp/239.254.201.123:8120
-CCTV-11 戏曲,http://server.juzhijian.com:8822/rtp/239.16.20.11:10110
-CCTV-11 戏曲,http://www.wjyu.top:4022/rtp/233.18.204.77:5140
-CCTV-11 戏曲,http://sdray.gicp.net:8822/rtp/239.16.20.11:10110
-CCTV-11 戏曲,http://0000505.xyz:8888/rtp/239.76.245.251:1234
-CCTV-11 戏曲,http://0000505.xyz:8888/rtp/239.76.252.251:9000
-CCTV-11 戏曲,http://nas.lyfkai.cn:19999/rtp/239.69.1.154:10560
-CCTV-11 戏曲,http://www.rongrong.me:14022/rtp/233.18.204.77:5140
-CCTV-11 戏曲,http://liuwenxiaokevin.top:14044/rtp/233.18.204.77:5140
-CCTV-11 戏曲,http://home.amucn.net:8800/rtp/239.49.0.127:8000
-CCTV-11 戏曲,http://www.huijie5421.cn:8800/rtp/239.49.0.127:8000
 CCTV-11 戏曲,http://8.134.101.151/cctv11
 CCTV-11 戏曲,http://8.134.101.151/cctv1-1
 CCTV-11 戏曲,http://8.134.101.151/cctv11-m
 CCTV-11 戏曲,http://8.134.101.151/cctv11-n
-CCTV-11 戏曲,http://esxi.juzhijian.com:8822/rtp/239.16.20.11:10110
-CCTV-11 戏曲,http://222.169.85.8:9901/tsfile/live/0011_1.m3u8
+CCTV-11 戏曲,http://www.huijie5421.cn:8800/rtp/239.49.0.127:8000
+CCTV-11 戏曲,http://www.sjwyp.com:4022/rtp/239.254.201.123:8120
+CCTV-11 戏曲,http://iptv.xxika.net:8188/rtp/239.77.1.108:5146
+CCTV-11 戏曲,http://vpn.famcloud.top:9878/rtp/239.3.1.152:8120
+CCTV-11 戏曲,http://www.yyf1991.top:9999/rtp/233.18.204.77:5140
+CCTV-11 戏曲,http://emby.xlangnan.cn:10316/rtp/239.254.201.123:8120
+CCTV-11 戏曲,http://home.amucn.net:8800/rtp/239.49.0.127:8000
+CCTV-11 戏曲,http://www.wjyu.top:4022/rtp/233.18.204.77:5140
+CCTV-11 戏曲,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.108:5146
+CCTV-11 戏曲,http://liuwenxiaokevin.top:14044/rtp/233.18.204.77:5140
+CCTV-11 戏曲,http://server.juzhijian.com:8822/rtp/239.16.20.11:10110
+CCTV-11 戏曲,http://0000505.xyz:8888/rtp/239.76.245.251:1234
+CCTV-11 戏曲,http://0000505.xyz:8888/rtp/239.76.252.251:9000
+CCTV-11 戏曲,http://sdray.gicp.net:8822/rtp/239.16.20.11:10110
+CCTV-11 戏曲,http://www.rongrong.me:14022/rtp/233.18.204.77:5140
+CCTV-11 戏曲,http://home.scanflove.com:7788/rtp/235.254.198.7:1304
+CCTV-11 戏曲,http://joyznm.i234.me:20000/rtp/239.3.1.152:8120
+CCTV-12 社会与法,http://192.151.150.154/live/cctv12hd.m3u8
+CCTV-12 社会与法,http://104.152.209.49:8181/720p/cctv12.m3u8
 CCTV-12 社会与法,http://74.91.26.218:82/live/cctv12hd.m3u8
-CCTV-12 社会与法,http://hiliu.myds.me:18088/rtp/239.69.1.106:10274
-CCTV-12 社会与法,http://www.sjwyp.com:4022/rtp/239.254.200.161:6000
-CCTV-12 社会与法,http://home.scanflove.com:7788/rtp/235.254.198.60:1516
-CCTV-12 社会与法,http://joyznm.i234.me:20000/rtp/239.3.1.64:8124
-CCTV-12 社会与法,http://vpn.famcloud.top:9878/rtp/239.3.1.64:8124
-CCTV-12 社会与法,http://emby.xlangnan.cn:10316/rtp/239.254.200.161:6000
-CCTV-12 社会与法,http://server.juzhijian.com:8822/rtp/239.16.20.12:10120
-CCTV-12 社会与法,http://www.wjyu.top:4022/rtp/233.18.204.78:5140
-CCTV-12 社会与法,http://sdray.gicp.net:8822/rtp/239.16.20.12:10120
-CCTV-12 社会与法,http://0000505.xyz:8888/rtp/239.76.246.162:1234
-CCTV-12 社会与法,http://0000505.xyz:8888/rtp/239.76.253.162:9000
-CCTV-12 社会与法,http://nas.lyfkai.cn:19999/rtp/239.69.1.106:10274
-CCTV-12 社会与法,http://www.rongrong.me:14022/rtp/233.18.204.78:5140
-CCTV-12 社会与法,http://liuwenxiaokevin.top:14044/rtp/233.18.204.78:5140
-CCTV-12 社会与法,http://home.amucn.net:8800/rtp/239.49.8.55:9822
-CCTV-12 社会与法,http://www.huijie5421.cn:8800/rtp/239.49.8.55:9822
 CCTV-12 社会与法,http://8.134.101.151/cctv12
 CCTV-12 社会与法,http://8.134.101.151/cctv12-m
 CCTV-12 社会与法,http://8.134.101.151/cctv12-n
 CCTV-12 社会与法,http://8.134.101.151/cctvnews.php?id=cctv12
-CCTV-12 社会与法,http://esxi.juzhijian.com:8822/rtp/239.16.20.12:10120
-CCTV-12 社会与法,http://222.169.85.8:9901/tsfile/live/0012_1.m3u8
-CCTV-13 新闻,http://119.39.9.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-12 社会与法,http://www.huijie5421.cn:8800/rtp/239.49.8.55:9822
+CCTV-12 社会与法,http://www.sjwyp.com:4022/rtp/239.254.200.161:6000
+CCTV-12 社会与法,http://vpn.famcloud.top:9878/rtp/239.3.1.64:8124
+CCTV-12 社会与法,http://emby.xlangnan.cn:10316/rtp/239.254.200.161:6000
+CCTV-12 社会与法,http://home.amucn.net:8800/rtp/239.49.8.55:9822
+CCTV-12 社会与法,http://www.wjyu.top:4022/rtp/233.18.204.78:5140
+CCTV-12 社会与法,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.136:5146
+CCTV-12 社会与法,http://liuwenxiaokevin.top:14044/rtp/233.18.204.78:5140
+CCTV-12 社会与法,http://server.juzhijian.com:8822/rtp/239.16.20.12:10120
+CCTV-12 社会与法,http://0000505.xyz:8888/rtp/239.76.246.162:1234
+CCTV-12 社会与法,http://0000505.xyz:8888/rtp/239.76.253.162:9000
+CCTV-12 社会与法,http://sdray.gicp.net:8822/rtp/239.16.20.12:10120
+CCTV-12 社会与法,http://www.rongrong.me:14022/rtp/233.18.204.78:5140
+CCTV-12 社会与法,http://home.scanflove.com:7788/rtp/235.254.198.60:1516
+CCTV-12 社会与法,http://joyznm.i234.me:20000/rtp/239.3.1.64:8124
 CCTV-13 新闻,http://74.91.26.218:82/live/cctv13hd.m3u8
-CCTV-13 新闻,http://hiliu.myds.me:18088/rtp/239.254.96.161:9040
-CCTV-13 新闻,http://www.sjwyp.com:4022/rtp/239.254.200.9:8264
-CCTV-13 新闻,http://home.scanflove.com:7788/rtp/235.254.198.9:1312
-CCTV-13 新闻,http://joyznm.i234.me:20000/rtp/239.3.1.124:8128
-CCTV-13 新闻,https://event.pull.hebtv.com/jishi/cp1.m3u8
-CCTV-13 新闻,http://vpn.famcloud.top:9878/rtp/239.3.1.124:8128
-CCTV-13 新闻,http://emby.xlangnan.cn:10316/rtp/239.254.200.9:8264
-CCTV-13 新闻,http://server.juzhijian.com:8822/rtp/239.16.20.13:10130
-CCTV-13 新闻,http://www.wjyu.top:4022/rtp/233.18.204.79:5140
-CCTV-13 新闻,http://sdray.gicp.net:8822/rtp/239.16.20.13:10130
-CCTV-13 新闻,http://0000505.xyz:8888/rtp/239.76.253.93:9000
-CCTV-13 新闻,http://0000505.xyz:8888/rtp/239.76.246.93:1234
-CCTV-13 新闻,http://nas.lyfkai.cn:19999/rtp/239.254.96.161:9040
-CCTV-13 新闻,http://www.rongrong.me:14022/rtp/233.18.204.79:5140
-CCTV-13 新闻,http://liuwenxiaokevin.top:14044/rtp/233.18.204.79:5140
-CCTV-13 新闻,http://home.amucn.net:8800/rtp/239.49.8.109:8000
-CCTV-13 新闻,http://www.huijie5421.cn:8800/rtp/239.49.8.109:8000
 CCTV-13 新闻,http://8.134.101.151/cctv13
 CCTV-13 新闻,http://8.134.101.151/cctv13-m
 CCTV-13 新闻,http://8.134.101.151/cctv13-2
@@ -326,104 +296,124 @@ CCTV-13 新闻,http://8.134.101.151/cctv13-3
 CCTV-13 新闻,http://8.134.101.151/cctv13-4
 CCTV-13 新闻,http://8.134.101.151/cctv13-n
 CCTV-13 新闻,http://8.134.101.151/cctvnews.php?id=cctv13
-CCTV-13 新闻,http://esxi.juzhijian.com:8822/rtp/239.16.20.13:10130
-CCTV-13 新闻,http://222.169.85.8:9901/tsfile/live/0013_1.m3u8
+CCTV-13 新闻,http://www.huijie5421.cn:8800/rtp/239.49.8.109:8000
+CCTV-13 新闻,http://www.sjwyp.com:4022/rtp/239.254.200.9:8264
+CCTV-13 新闻,http://vpn.famcloud.top:9878/rtp/239.3.1.124:8128
+CCTV-13 新闻,http://www.yyf1991.top:9999/rtp/233.18.204.79:5140
+CCTV-13 新闻,http://emby.xlangnan.cn:10316/rtp/239.254.200.9:8264
+CCTV-13 新闻,http://home.amucn.net:8800/rtp/239.49.8.109:8000
+CCTV-13 新闻,http://www.wjyu.top:4022/rtp/233.18.204.79:5140
+CCTV-13 新闻,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.196:5146
+CCTV-13 新闻,http://liuwenxiaokevin.top:14044/rtp/233.18.204.79:5140
+CCTV-13 新闻,http://server.juzhijian.com:8822/rtp/239.16.20.13:10130
+CCTV-13 新闻,http://0000505.xyz:8888/rtp/239.76.253.93:9000
+CCTV-13 新闻,http://0000505.xyz:8888/rtp/239.76.246.93:1234
+CCTV-13 新闻,http://sdray.gicp.net:8822/rtp/239.16.20.13:10130
+CCTV-13 新闻,http://www.rongrong.me:14022/rtp/233.18.204.79:5140
+CCTV-13 新闻,http://home.scanflove.com:7788/rtp/235.254.198.9:1312
+CCTV-13 新闻,http://joyznm.i234.me:20000/rtp/239.3.1.124:8128
+CCTV-13 新闻,http://119.39.9.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-14 少儿,http://104.152.209.49:8181/720p/cctv14.m3u8
 CCTV-14 少儿,http://74.91.26.218:82/live/cctv14hd.m3u8
-CCTV-14 少儿,http://hiliu.myds.me:18088/rtp/239.69.1.107:10280
-CCTV-14 少儿,http://www.sjwyp.com:4022/rtp/239.254.200.162:6000
-CCTV-14 少儿,http://joyznm.i234.me:20000/rtp/239.3.1.65:8132
-CCTV-14 少儿,https://event.pull.hebtv.com/jishi/cp2.m3u8
-CCTV-14 少儿,http://vpn.famcloud.top:9878/rtp/239.3.1.65:8132
-CCTV-14 少儿,http://emby.xlangnan.cn:10316/rtp/239.254.200.162:6000
-CCTV-14 少儿,http://server.juzhijian.com:8822/rtp/239.16.20.14:10140
-CCTV-14 少儿,http://www.wjyu.top:4022/rtp/233.18.204.80:5140
-CCTV-14 少儿,http://sdray.gicp.net:8822/rtp/239.16.20.14:10140
-CCTV-14 少儿,http://nas.lyfkai.cn:19999/rtp/239.69.1.107:10280
-CCTV-14 少儿,http://www.rongrong.me:14022/rtp/233.18.204.80:5140
-CCTV-14 少儿,http://liuwenxiaokevin.top:14044/rtp/233.18.204.80:5140
-CCTV-14 少儿,http://home.amucn.net:8800/rtp/239.49.8.56:9826
-CCTV-14 少儿,http://www.huijie5421.cn:8800/rtp/239.49.8.56:9826
 CCTV-14 少儿,http://8.134.101.151/cctv14
 CCTV-14 少儿,http://8.134.101.151/cctv14-m
 CCTV-14 少儿,http://8.134.101.151/cctv14-n
-CCTV-14 少儿,http://esxi.juzhijian.com:8822/rtp/239.16.20.14:10140
-CCTV-14 少儿,http://222.169.85.8:9901/tsfile/live/0014_1.m3u8
-CCTV-14 少儿,http://222.169.85.8:9901/tsfile/live/0014_1.m3u8?key=txiptv
-CCTV-15 音乐,http://iptv.xxika.net:8188/rtp/239.77.1.239:5146
-CCTV-15 音乐,http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-14 少儿,http://www.huijie5421.cn:8800/rtp/239.49.8.56:9826
+CCTV-14 少儿,http://www.sjwyp.com:4022/rtp/239.254.200.162:6000
+CCTV-14 少儿,http://vpn.famcloud.top:9878/rtp/239.3.1.65:8132
+CCTV-14 少儿,http://www.yyf1991.top:9999/rtp/233.18.204.80:5140
+CCTV-14 少儿,http://emby.xlangnan.cn:10316/rtp/239.254.200.162:6000
+CCTV-14 少儿,http://home.amucn.net:8800/rtp/239.49.8.56:9826
+CCTV-14 少儿,http://www.wjyu.top:4022/rtp/233.18.204.80:5140
+CCTV-14 少儿,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.133:5146
+CCTV-14 少儿,http://liuwenxiaokevin.top:14044/rtp/233.18.204.80:5140
+CCTV-14 少儿,http://server.juzhijian.com:8822/rtp/239.16.20.14:10140
+CCTV-14 少儿,http://sdray.gicp.net:8822/rtp/239.16.20.14:10140
+CCTV-14 少儿,http://www.rongrong.me:14022/rtp/233.18.204.80:5140
+CCTV-14 少儿,http://joyznm.i234.me:20000/rtp/239.3.1.65:8132
+CCTV-15 音乐,http://192.151.150.154/live/cctv15hd.m3u8
+CCTV-15 音乐,http://104.152.209.49:8181/720p/cctv15.m3u8
 CCTV-15 音乐,http://74.91.26.218:82/live/cctv15hd.m3u8
-CCTV-15 音乐,http://hiliu.myds.me:18088/rtp/239.69.1.155:10566
-CCTV-15 音乐,http://www.sjwyp.com:4022/rtp/239.254.201.124:8136
-CCTV-15 音乐,http://home.scanflove.com:7788/rtp/235.254.198.11:1320
-CCTV-15 音乐,http://joyznm.i234.me:20000/rtp/239.3.1.153:8136
-CCTV-15 音乐,http://vpn.famcloud.top:9878/rtp/239.3.1.153:8136
-CCTV-15 音乐,http://emby.xlangnan.cn:10316/rtp/239.254.201.124:8136
-CCTV-15 音乐,http://server.juzhijian.com:8822/rtp/239.16.20.15:10150
-CCTV-15 音乐,http://www.wjyu.top:4022/rtp/233.18.204.81:5140
-CCTV-15 音乐,http://sdray.gicp.net:8822/rtp/239.16.20.15:10150
-CCTV-15 音乐,http://0000505.xyz:8888/rtp/239.76.252.252:9000
-CCTV-15 音乐,http://nas.lyfkai.cn:19999/rtp/239.69.1.155:10566
-CCTV-15 音乐,http://www.rongrong.me:14022/rtp/233.18.204.81:5140
-CCTV-15 音乐,http://liuwenxiaokevin.top:14044/rtp/233.18.204.81:5140
-CCTV-15 音乐,http://home.amucn.net:8800/rtp/239.49.0.128:8000
-CCTV-15 音乐,http://www.huijie5421.cn:8800/rtp/239.49.0.128:8000
 CCTV-15 音乐,http://8.134.101.151/cctv15
 CCTV-15 音乐,http://8.134.101.151/cctv15-m
 CCTV-15 音乐,http://8.134.101.151/cctv15-n
-CCTV-15 音乐,http://esxi.juzhijian.com:8822/rtp/239.16.20.15:10150
-CCTV-15 音乐,http://222.169.85.8:9901/tsfile/live/0015_1.m3u8
-CCTV-16 奥林匹克,http://hiliu.myds.me:18088/rtp/239.69.1.247:11124
+CCTV-15 音乐,http://www.huijie5421.cn:8800/rtp/239.49.0.128:8000
+CCTV-15 音乐,http://www.sjwyp.com:4022/rtp/239.254.201.124:8136
+CCTV-15 音乐,http://iptv.xxika.net:8188/rtp/239.77.1.239:5146
+CCTV-15 音乐,http://vpn.famcloud.top:9878/rtp/239.3.1.153:8136
+CCTV-15 音乐,http://www.yyf1991.top:9999/rtp/233.18.204.81:5140
+CCTV-15 音乐,http://emby.xlangnan.cn:10316/rtp/239.254.201.124:8136
+CCTV-15 音乐,http://home.amucn.net:8800/rtp/239.49.0.128:8000
+CCTV-15 音乐,http://www.wjyu.top:4022/rtp/233.18.204.81:5140
+CCTV-15 音乐,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.239:5146
+CCTV-15 音乐,http://liuwenxiaokevin.top:14044/rtp/233.18.204.81:5140
+CCTV-15 音乐,http://server.juzhijian.com:8822/rtp/239.16.20.15:10150
+CCTV-15 音乐,http://0000505.xyz:8888/rtp/239.76.252.252:9000
+CCTV-15 音乐,http://sdray.gicp.net:8822/rtp/239.16.20.15:10150
+CCTV-15 音乐,http://www.rongrong.me:14022/rtp/233.18.204.81:5140
+CCTV-15 音乐,http://home.scanflove.com:7788/rtp/235.254.198.11:1320
+CCTV-15 音乐,http://joyznm.i234.me:20000/rtp/239.3.1.153:8136
+CCTV-15 音乐,http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-16 奥林匹克,http://104.152.209.49:8181/720p/cctv16.m3u8
+CCTV-16 奥林匹克,http://8.134.101.151/cctv16
+CCTV-16 奥林匹克,http://8.134.101.151/cctv16-n
+CCTV-16 奥林匹克,http://www.huijie5421.cn:8800/rtp/239.49.8.31:8000
 CCTV-16 奥林匹克,http://www.sjwyp.com:4022/rtp/239.254.200.61:6344
-CCTV-16 奥林匹克,http://joyznm.i234.me:20000/rtp/239.3.1.184:8001
 CCTV-16 奥林匹克,http://vpn.famcloud.top:9878/rtp/239.3.1.184:8001
+CCTV-16 奥林匹克,http://www.yyf1991.top:9999/rtp/233.18.204.82:5140
+CCTV-16 奥林匹克,http://www.yyf1991.top:9999/rtp/233.18.204.114:5140
+CCTV-16 奥林匹克,http://www.yyf1991.top:9999/rtp/233.18.204.215:5140
 CCTV-16 奥林匹克,http://emby.xlangnan.cn:10316/rtp/239.254.200.61:6344
+CCTV-16 奥林匹克,http://home.amucn.net:8800/rtp/239.49.8.31:8000
 CCTV-16 奥林匹克,http://www.wjyu.top:4022/rtp/233.18.204.82:5140
 CCTV-16 奥林匹克,http://www.wjyu.top:4022/rtp/233.18.204.215:5140
+CCTV-16 奥林匹克,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.165:5146
+CCTV-16 奥林匹克,http://liuwenxiaokevin.top:14044/rtp/233.18.204.82:5140
+CCTV-16 奥林匹克,http://liuwenxiaokevin.top:14044/rtp/233.18.204.114:5140
+CCTV-16 奥林匹克,http://liuwenxiaokevin.top:14044/rtp/233.18.204.215:5140
 CCTV-16 奥林匹克,http://0000505.xyz:8888/rtp/239.76.253.98:9000
 CCTV-16 奥林匹克,http://0000505.xyz:8888/rtp/239.76.246.98:1234
 CCTV-16 奥林匹克,http://0000505.xyz:8888/rtp/239.76.254.200:9000
 CCTV-16 奥林匹克,http://0000505.xyz:8888/rtp/239.76.253.230:9000
-CCTV-16 奥林匹克,http://nas.lyfkai.cn:19999/rtp/239.69.1.247:11124
-CCTV-16 奥林匹克,http://liuwenxiaokevin.top:14044/rtp/233.18.204.82:5140
-CCTV-16 奥林匹克,http://liuwenxiaokevin.top:14044/rtp/233.18.204.114:5140
-CCTV-16 奥林匹克,http://liuwenxiaokevin.top:14044/rtp/233.18.204.215:5140
-CCTV-16 奥林匹克,http://home.amucn.net:8800/rtp/239.49.8.31:8000
-CCTV-16 奥林匹克,http://www.huijie5421.cn:8800/rtp/239.49.8.31:8000
-CCTV-16 奥林匹克,http://8.134.101.151/cctv16
-CCTV-16 奥林匹克,http://8.134.101.151/cctv16-n
+CCTV-16 奥林匹克,http://joyznm.i234.me:20000/rtp/239.3.1.184:8001
+CCTV-17 农业农村,http://192.151.150.154/live/cctv17hd.m3u8
+CCTV-17 农业农村,http://104.152.209.49:8181/720p/cctv17.m3u8
 CCTV-17 农业农村,http://74.91.26.218:82/live/cctv17hd.m3u8
-CCTV-17 农业农村,http://hiliu.myds.me:18088/rtp/239.69.1.152:10548
-CCTV-17 农业农村,http://www.sjwyp.com:4022/rtp/239.254.201.120:8144
-CCTV-17 农业农村,http://joyznm.i234.me:20000/rtp/239.3.1.151:8144
-CCTV-17 农业农村,http://vpn.famcloud.top:9878/rtp/239.3.1.151:8144
-CCTV-17 农业农村,http://emby.xlangnan.cn:10316/rtp/239.254.201.120:8144
-CCTV-17 农业农村,http://server.juzhijian.com:8822/rtp/239.16.20.7:10070
-CCTV-17 农业农村,http://www.wjyu.top:4022/rtp/233.18.204.83:5140
-CCTV-17 农业农村,http://sdray.gicp.net:8822/rtp/239.16.20.7:10070
-CCTV-17 农业农村,http://0000505.xyz:8888/rtp/239.76.252.238:9000
-CCTV-17 农业农村,http://0000505.xyz:8888/rtp/239.76.245.238:1234
-CCTV-17 农业农村,http://nas.lyfkai.cn:19999/rtp/239.69.1.152:10548
-CCTV-17 农业农村,http://www.rongrong.me:14022/rtp/233.18.204.83:5140
-CCTV-17 农业农村,http://liuwenxiaokevin.top:14044/rtp/233.18.204.83:5140
-CCTV-17 农业农村,http://home.amucn.net:8800/rtp/239.49.8.52:9810
-CCTV-17 农业农村,http://www.huijie5421.cn:8800/rtp/239.49.8.52:9810
 CCTV-17 农业农村,http://8.134.101.151/cctv17
 CCTV-17 农业农村,http://8.134.101.151/cctv17-m
 CCTV-17 农业农村,http://8.134.101.151/cctv17-n
 CCTV-17 农业农村,http://8.134.101.151/cctvnews.php?id=cctv17
-CCTV-17 农业农村,http://esxi.juzhijian.com:8822/rtp/239.16.20.7:10070
-CCTV-17 农业农村,http://222.169.85.8:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-17 农业农村,http://222.169.85.8:9901/tsfile/live/0007_1.m3u8
+CCTV-17 农业农村,http://www.huijie5421.cn:8800/rtp/239.49.8.52:9810
+CCTV-17 农业农村,http://www.sjwyp.com:4022/rtp/239.254.201.120:8144
+CCTV-17 农业农村,http://vpn.famcloud.top:9878/rtp/239.3.1.151:8144
+CCTV-17 农业农村,http://www.yyf1991.top:9999/rtp/233.18.204.83:5140
+CCTV-17 农业农村,http://emby.xlangnan.cn:10316/rtp/239.254.201.120:8144
+CCTV-17 农业农村,http://home.amucn.net:8800/rtp/239.49.8.52:9810
+CCTV-17 农业农村,http://www.wjyu.top:4022/rtp/233.18.204.83:5140
+CCTV-17 农业农村,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.198:5146
+CCTV-17 农业农村,http://liuwenxiaokevin.top:14044/rtp/233.18.204.83:5140
+CCTV-17 农业农村,http://server.juzhijian.com:8822/rtp/239.16.20.7:10070
+CCTV-17 农业农村,http://0000505.xyz:8888/rtp/239.76.252.238:9000
+CCTV-17 农业农村,http://0000505.xyz:8888/rtp/239.76.245.238:1234
+CCTV-17 农业农村,http://sdray.gicp.net:8822/rtp/239.16.20.7:10070
+CCTV-17 农业农村,http://www.rongrong.me:14022/rtp/233.18.204.83:5140
+CCTV-17 农业农村,http://joyznm.i234.me:20000/rtp/239.3.1.151:8144
+CCTV-17 农业农村,http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-4K 超高清,http://104.152.209.49:8181/720p/cctv4k.m3u8
 CCTV-4K 超高清,http://8.134.101.151/cctv4k
 CCTV-4K 超高清,http://8.134.101.151/cctvnews.php?id=cctv4k
+CCTV-8K 超高清,http://104.152.209.49:8181/720p/cctv8k.m3u8
 CCTV-8K 超高清,http://8.134.101.151/cctv8k
 CETV-2 教育教学,http://8.134.101.151/cetv2
 CETV-4 职业教育,http://8.134.101.151/cetv4
 CGTN-英语,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 CGTN-纪录,https://0472.org/hls/cgtnd.m3u8
-CGTN-纪录,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+CGTN-纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 CGTN-纪录,http://8.134.101.151/cgtndoc
+CGTN-纪录,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+CCTV-卫生健康,http://104.152.209.49:8181/720p/wsjk.m3u8
 央视付费频道,#genre#
+文化精品,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 文化精品,http://107.150.60.122/live/ysjp.m3u8
 文化精品,http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
 文化精品,https://hls-gateway.vpstv.net/streams/708832.m3u8
@@ -442,6 +432,7 @@ CGTN-纪录,http://8.134.101.151/cgtndoc
 风云音乐,http://www.qfly9236.cn:8888/rtp/239.253.92.111:8060
 风云音乐,http://www.zzlag.top:9087/tsfile/live/1032_1.m3u8?key=txiptv
 风云音乐,http://gzly.hkychina.com:6002/udp/239.252.219.87:5140
+第一剧场,https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 第一剧场,http://107.150.60.122/live/dyjc.m3u8
 第一剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
 第一剧场,http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
@@ -457,8 +448,8 @@ CGTN-纪录,http://8.134.101.151/cgtndoc
 女性时尚,http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 女性时尚,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
 女性时尚,http://207.56.13.146:81/cdnlive/nxss.m3u8
-高尔夫网球,http://207.56.13.146:81/cdnlive/gefwq.m3u8
 高尔夫网球,http://104.152.209.49:8181/720p/gefwq.m3u8
+高尔夫网球,http://207.56.13.146:81/cdnlive/gefwq.m3u8
 高尔夫网球,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 高尔夫网球,https://hls-gateway.vpstv.net/streams/708857.m3u8
 风云足球,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
@@ -469,8 +460,8 @@ CGTN-纪录,http://8.134.101.151/cgtndoc
 电视指南,http://gzly.hkychina.com:6002/udp/239.252.219.97:5140
 世界地理,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
 世界地理,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 兵器科技,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 兵器科技,http://207.56.13.146:81/cdnlive/gfjs.m3u8
 兵器科技,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs
@@ -478,411 +469,379 @@ CGTN-纪录,http://8.134.101.151/cgtndoc
 张家口-1,https://nlive.zjkgdcs.com:8572/live/xwzhpd.m3u8
 张家口-1,http://nlive.zjkgdcs.com:8091/live/xwzhpd.m3u8
 张家口-2,https://nlive.zjkgdcs.com:8572/live/zjktv2.m3u8
-北京卫视,http://36.136.38.87:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-北京卫视,http://hiliu.myds.me:18088/rtp/239.254.96.141:8920
+北京卫视,http://104.152.209.49:8181/720p/bjws.m3u8
+北京卫视,http://8.134.101.151/beijing
+北京卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.11:9414
 北京卫视,http://www.sjwyp.com:4022/rtp/239.254.200.47:8024
-北京卫视,http://home.scanflove.com:7788/rtp/235.254.198.66:1540
-北京卫视,http://joyznm.i234.me:20000/rtp/239.3.1.241:8000
 北京卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.241:8000
-北京卫视,http://server.juzhijian.com:8822/rtp/239.16.20.76:10760
+北京卫视,http://www.yyf1991.top:9999/rtp/233.18.204.87:5140
+北京卫视,http://home.amucn.net:8800/rtp/239.49.8.11:9414
 北京卫视,http://www.wjyu.top:4022/rtp/233.18.204.87:5140
+北京卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.91:5146
+北京卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.87:5140
+北京卫视,http://server.juzhijian.com:8822/rtp/239.16.20.76:10760
 北京卫视,http://0000505.xyz:8888/rtp/239.76.246.184:1234
 北京卫视,http://0000505.xyz:8888/rtp/239.76.253.184:9000
-北京卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.141:8920
 北京卫视,http://www.rongrong.me:14022/rtp/233.18.204.87:5140
-北京卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.87:5140
-北京卫视,http://home.amucn.net:8800/rtp/239.49.8.11:9414
-北京卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.11:9414
-北京卫视,http://8.134.101.151/beijing
-北京卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.76:10760
-北京卫视,http://222.169.85.8:9901/tsfile/live/0017_1.m3u8
-东方卫视,http://hiliu.myds.me:18088/rtp/239.254.96.142:8926
-东方卫视,http://www.sjwyp.com:4022/rtp/239.254.200.52:8032
-东方卫视,http://home.scanflove.com:7788/rtp/235.254.198.73:1568
-东方卫视,http://joyznm.i234.me:20000/rtp/239.3.1.136:8032
-东方卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.136:8032
-东方卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.52:8032
-东方卫视,http://server.juzhijian.com:8822/rtp/239.16.20.73:10730
-东方卫视,http://www.wjyu.top:4022/rtp/233.18.204.51:5140
-东方卫视,http://sdray.gicp.net:8822/rtp/239.16.20.73:10730
-东方卫视,http://0000505.xyz:8888/rtp/239.76.246.186:1234
-东方卫视,http://0000505.xyz:8888/rtp/239.76.253.186:9000
-东方卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.142:8926
-东方卫视,http://www.rongrong.me:14022/rtp/233.18.204.51:5140
-东方卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.51:5140
-东方卫视,http://home.amucn.net:8800/rtp/239.49.8.17:9606
-东方卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.17:9606
+北京卫视,http://home.scanflove.com:7788/rtp/235.254.198.66:1540
+北京卫视,http://joyznm.i234.me:20000/rtp/239.3.1.241:8000
+北京卫视,http://36.136.38.87:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+东方卫视,http://104.152.209.49:8181/720p/dfws.m3u8
 东方卫视,http://8.134.101.151/dongfang
 东方卫视,http://8.134.101.151/dfws4k
-东方卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.73:10730
-东方卫视,http://222.169.85.8:9901/tsfile/live/0018_1.m3u8
-天津卫视,http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
+东方卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.17:9606
+东方卫视,http://www.sjwyp.com:4022/rtp/239.254.200.52:8032
+东方卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.136:8032
+东方卫视,http://www.yyf1991.top:9999/rtp/233.18.204.51:5140
+东方卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.52:8032
+东方卫视,http://home.amucn.net:8800/rtp/239.49.8.17:9606
+东方卫视,http://www.wjyu.top:4022/rtp/233.18.204.51:5140
+东方卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.218:5146
+东方卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.51:5140
+东方卫视,http://server.juzhijian.com:8822/rtp/239.16.20.73:10730
+东方卫视,http://0000505.xyz:8888/rtp/239.76.246.186:1234
+东方卫视,http://0000505.xyz:8888/rtp/239.76.253.186:9000
+东方卫视,http://sdray.gicp.net:8822/rtp/239.16.20.73:10730
+东方卫视,http://www.rongrong.me:14022/rtp/233.18.204.51:5140
+东方卫视,http://home.scanflove.com:7788/rtp/235.254.198.73:1568
+东方卫视,http://joyznm.i234.me:20000/rtp/239.3.1.136:8032
 天津卫视,http://8.134.101.151/tianjin
-天津卫视,http://222.169.85.8:9901/tsfile/live/0135_1.m3u8
-天津卫视,http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-重庆卫视,http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-重庆卫视,http://hiliu.myds.me:18088/rtp/239.69.1.149:10530
+天津卫视,http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
+重庆卫视,http://192.151.150.154/live/cqwshd.m3u8
+重庆卫视,http://8.134.101.151/chongqing
 重庆卫视,http://www.sjwyp.com:4022/rtp/239.254.200.203:6323
 重庆卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.122:8160
 重庆卫视,http://home.amucn.net:8800/rtp/239.49.8.57:9830
-重庆卫视,http://8.134.101.151/chongqing
-重庆卫视,http://222.169.85.8:9901/tsfile/live/0142_1.m3u8
-重庆卫视,http://222.169.85.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+重庆卫视,http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
 黑龙江卫视,http://8.134.101.151/heilongjiang
-吉林卫视,http://36.136.38.87:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+黑龙江卫视,https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/chunks.m3u8
+黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 吉林卫视,http://8.134.101.151/jilin
-辽宁卫视,http://119.39.9.8:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
-辽宁卫视,http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+吉林卫视,http://36.136.38.87:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 辽宁卫视,http://8.134.101.151/liaoning
-河北卫视,http://hiliu.myds.me:18088/rtp/239.254.96.113:9616
-河北卫视,http://www.sjwyp.com:4022/rtp/239.254.200.174:6000
-河北卫视,http://home.scanflove.com:7788/rtp/235.254.198.184:7980
-河北卫视,http://joyznm.i234.me:20000/rtp/239.3.1.148:8072
-河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
-河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-河北卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.148:8072
-河北卫视,http://server.juzhijian.com:8822/rtp/239.16.20.88:10880
-河北卫视,http://www.wjyu.top:4022/rtp/233.18.204.103:5140
-河北卫视,http://sdray.gicp.net:8822/rtp/239.16.20.88:10880
-河北卫视,http://0000505.xyz:8888/rtp/239.76.245.199:1234
-河北卫视,http://0000505.xyz:8888/rtp/239.76.252.199:9000
-河北卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.113:9616
-河北卫视,http://www.rongrong.me:14022/rtp/233.18.204.103:5140
-河北卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.103:5140
-河北卫视,http://home.amucn.net:8800/rtp/239.49.8.114:8000
-河北卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.114:8000
+辽宁卫视,http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+辽宁卫视,http://119.39.9.8:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
+河北卫视,http://192.151.150.154/live/hewshd.m3u8
 河北卫视,http://8.134.101.151/hebei
 河北卫视,http://8.134.101.151/hebws-2
 河北卫视,http://8.134.101.151/hebws-1
-河北卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.88:10880
-河南卫视,http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
-河南卫视,http://36.136.38.87:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-河南卫视,http://hiliu.myds.me:18088/rtp/239.69.1.168:10644
+河北卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.114:8000
+河北卫视,http://www.sjwyp.com:4022/rtp/239.254.200.174:6000
+河北卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.148:8072
+河北卫视,http://home.amucn.net:8800/rtp/239.49.8.114:8000
+河北卫视,http://www.wjyu.top:4022/rtp/233.18.204.103:5140
+河北卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.214:5146
+河北卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.103:5140
+河北卫视,http://server.juzhijian.com:8822/rtp/239.16.20.88:10880
+河北卫视,http://0000505.xyz:8888/rtp/239.76.245.199:1234
+河北卫视,http://0000505.xyz:8888/rtp/239.76.252.199:9000
+河北卫视,http://sdray.gicp.net:8822/rtp/239.16.20.88:10880
+河北卫视,http://www.rongrong.me:14022/rtp/233.18.204.103:5140
+河北卫视,http://home.scanflove.com:7788/rtp/235.254.198.184:7980
+河北卫视,http://joyznm.i234.me:20000/rtp/239.3.1.148:8072
+河南卫视,http://104.152.209.49:8181/720p/haws.m3u8
+河南卫视,http://8.134.101.151/henan
+河南卫视,http://8.134.101.151/henws-1
+河南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.29:8000
 河南卫视,http://www.sjwyp.com:4022/rtp/239.254.201.16:7174
-河南卫视,http://home.scanflove.com:7788/rtp/235.254.198.26:1380
-河南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.50:8184
 河南卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.50:8184
-河南卫视,http://server.juzhijian.com:8822/rtp/239.16.20.21:10210
+河南卫视,http://www.yyf1991.top:9999/rtp/233.18.204.105:5140
+河南卫视,http://home.amucn.net:8800/rtp/239.49.8.29:8000
 河南卫视,http://www.wjyu.top:4022/rtp/233.18.204.105:5140
-河南卫视,http://sdray.gicp.net:8822/rtp/239.16.20.21:10210
+河南卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.17:5146
+河南卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.105:5140
+河南卫视,http://server.juzhijian.com:8822/rtp/239.16.20.21:10210
 河南卫视,http://0000505.xyz:8888/rtp/239.76.253.202:9000
 河南卫视,http://0000505.xyz:8888/rtp/239.76.246.202:1234
 河南卫视,http://0000505.xyz:8888/rtp/239.76.246.203:1234
-河南卫视,http://nas.lyfkai.cn:19999/rtp/239.69.1.168:10644
-河南卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.105:5140
-河南卫视,http://home.amucn.net:8800/rtp/239.49.8.29:8000
-河南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.29:8000
-河南卫视,http://8.134.101.151/henan
-河南卫视,http://8.134.101.151/henws-1
-河南卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.21:10210
-河南卫视,http://222.169.85.8:9901/tsfile/live/0139_1.m3u8
-河南卫视,http://222.169.85.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+河南卫视,http://sdray.gicp.net:8822/rtp/239.16.20.21:10210
+河南卫视,http://home.scanflove.com:7788/rtp/235.254.198.26:1380
+河南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.50:8184
+河南卫视,http://36.136.38.87:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+河南卫视,http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
 河南卫视,http://lxajh.top/tv/hn.php?id=hnws
-湖北卫视,http://hiliu.myds.me:18088/rtp/239.254.96.115:8664
-湖北卫视,http://www.745612.xyz:7788/rtp/235.254.198.72:1564
+湖北卫视,http://192.151.150.154/live/hbwshd.m3u8
+湖北卫视,http://8.134.101.151/hubei
+湖北卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.8:9632
 湖北卫视,http://www.sjwyp.com:4022/rtp/239.254.200.164:6000
-湖北卫视,http://home.scanflove.com:7788/rtp/235.254.198.72:1564
-湖北卫视,http://joyznm.i234.me:20000/rtp/239.3.1.138:8044
+湖北卫视,http://www.745612.xyz:7788/rtp/235.254.198.72:1564
 湖北卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.138:8044
+湖北卫视,http://www.yyf1991.top:9999/rtp/233.18.204.92:5140
 湖北卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.164:6000
-湖北卫视,http://server.juzhijian.com:8822/rtp/239.16.20.87:10870
+湖北卫视,http://home.amucn.net:8800/rtp/239.49.8.8:9632
 湖北卫视,http://www.wjyu.top:4022/rtp/233.18.204.92:5140
-湖北卫视,http://sdray.gicp.net:8822/rtp/239.16.20.87:10870
+湖北卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.95:5146
+湖北卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.92:5140
+湖北卫视,http://server.juzhijian.com:8822/rtp/239.16.20.87:10870
 湖北卫视,http://0000505.xyz:8888/rtp/239.76.246.193:1234
 湖北卫视,http://0000505.xyz:8888/rtp/239.76.253.193:9000
-湖北卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.115:8664
+湖北卫视,http://sdray.gicp.net:8822/rtp/239.16.20.87:10870
 湖北卫视,http://www.rongrong.me:14022/rtp/233.18.204.92:5140
-湖北卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.92:5140
-湖北卫视,http://home.amucn.net:8800/rtp/239.49.8.8:9632
-湖北卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.8:9632
-湖北卫视,http://8.134.101.151/hubei
-湖北卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.87:10870
-湖北卫视,http://222.169.85.8:9901/tsfile/live/0132_1.m3u8
-湖南卫视,http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
-湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖北卫视,http://home.scanflove.com:7788/rtp/235.254.198.72:1564
+湖北卫视,http://joyznm.i234.me:20000/rtp/239.3.1.138:8044
+湖南卫视,http://192.151.150.154/live/hnwshd.m3u8
+湖南卫视,http://104.152.209.49:8181/720p/hnws.m3u8
 湖南卫视,http://74.91.26.218:82/live/hnwshd.m3u8
-湖南卫视,http://hiliu.myds.me:18088/rtp/239.254.96.139:8908
+湖南卫视,http://8.134.101.151/hunan
+湖南卫视,http://8.134.101.151/hnws4k
+湖南卫视,http://8.134.101.151/hnws4k-1
+湖南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.12:9418
+湖南卫视,http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视,http://www.sjwyp.com:4022/rtp/239.254.200.48:8012
-湖南卫视,http://home.scanflove.com:7788/rtp/235.254.198.62:1524
-湖南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.132:8012
 湖南卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.132:8012
+湖南卫视,http://www.yyf1991.top:9999/rtp/233.18.204.86:5140
 湖南卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.48:8012
-湖南卫视,http://server.juzhijian.com:8822/rtp/239.16.20.72:10720
+湖南卫视,http://home.amucn.net:8800/rtp/239.49.8.12:9418
 湖南卫视,http://www.wjyu.top:4022/rtp/233.18.204.86:5140
-湖南卫视,http://sdray.gicp.net:8822/rtp/239.16.20.72:10720
+湖南卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.5:5146
+湖南卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.86:5140
+湖南卫视,http://server.juzhijian.com:8822/rtp/239.16.20.72:10720
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.245.115:1234
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.246.101:1234
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.252.115:9000
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.253.101:9000
-湖南卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.139:8908
-湖南卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.86:5140
-湖南卫视,http://home.amucn.net:8800/rtp/239.49.8.12:9418
-湖南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.12:9418
-湖南卫视,http://8.134.101.151/hunan
-湖南卫视,http://8.134.101.151/hnws4k
-湖南卫视,http://8.134.101.151/hnws4k-1
-湖南卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.72:10720
-湖南卫视,http://222.169.85.8:9901/tsfile/live/0128_1.m3u8
+湖南卫视,http://sdray.gicp.net:8822/rtp/239.16.20.72:10720
+湖南卫视,http://home.scanflove.com:7788/rtp/235.254.198.62:1524
+湖南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.132:8012
+山东卫视,http://192.151.150.154/live/sdwshd.m3u8
 山东卫视,http://8.134.101.151/shandong
-山东卫视,http://222.169.85.8:9901/tsfile/live/0131_1.m3u8
-山西卫视,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 山西卫视,http://8.134.101.151/shanxi
-山西卫视,http://222.169.85.8:9901/tsfile/live/0118_1.m3u8
-山西卫视,http://222.169.85.8:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-江苏卫视,http://hiliu.myds.me:18088/rtp/239.254.96.144:8938
-江苏卫视,http://www.sjwyp.com:4022/rtp/239.254.200.51:8028
-江苏卫视,http://home.scanflove.com:7788/rtp/235.254.198.64:1532
-江苏卫视,http://joyznm.i234.me:20000/rtp/239.3.1.135:8028
-江苏卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.135:8028
-江苏卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.51:8028
-江苏卫视,http://server.juzhijian.com:8822/rtp/239.16.20.74:10740
-江苏卫视,http://www.wjyu.top:4022/rtp/233.18.204.85:5140
-江苏卫视,http://sdray.gicp.net:8822/rtp/239.16.20.74:10740
-江苏卫视,http://0000505.xyz:8888/rtp/239.76.253.181:9000
-江苏卫视,http://0000505.xyz:8888/rtp/239.76.246.181:1234
-江苏卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.144:8938
-江苏卫视,http://www.rongrong.me:14022/rtp/233.18.204.85:5140
-江苏卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.85:5140
-江苏卫视,http://home.amucn.net:8800/rtp/239.49.8.16:9602
-江苏卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.16:9602
+山西卫视,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+江苏卫视,http://104.152.209.49:8181/720p/jsws.m3u8
 江苏卫视,http://8.134.101.151/jiangsu
 江苏卫视,http://8.134.101.151/jsws4k
-江苏卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.74:10740
-江苏卫视,http://222.169.85.8:9901/tsfile/live/0127_1.m3u8
-江西卫视,http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
-江西卫视,http://36.136.38.87:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-江西卫视,http://hiliu.myds.me:18088/rtp/239.69.1.126:10394
+江苏卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.16:9602
+江苏卫视,http://www.sjwyp.com:4022/rtp/239.254.200.51:8028
+江苏卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.135:8028
+江苏卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.51:8028
+江苏卫视,http://home.amucn.net:8800/rtp/239.49.8.16:9602
+江苏卫视,http://www.wjyu.top:4022/rtp/233.18.204.85:5140
+江苏卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.18:5146
+江苏卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.85:5140
+江苏卫视,http://server.juzhijian.com:8822/rtp/239.16.20.74:10740
+江苏卫视,http://0000505.xyz:8888/rtp/239.76.253.181:9000
+江苏卫视,http://0000505.xyz:8888/rtp/239.76.246.181:1234
+江苏卫视,http://sdray.gicp.net:8822/rtp/239.16.20.74:10740
+江苏卫视,http://www.rongrong.me:14022/rtp/233.18.204.85:5140
+江苏卫视,http://home.scanflove.com:7788/rtp/235.254.198.64:1532
+江苏卫视,http://joyznm.i234.me:20000/rtp/239.3.1.135:8028
+江西卫视,http://192.151.150.154/live/jxwshd.m3u8
+江西卫视,http://8.134.101.151/jiangxi
+江西卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.111:8000
 江西卫视,http://www.sjwyp.com:4022/rtp/239.254.201.12:6290
-江西卫视,http://joyznm.i234.me:20000/rtp/239.3.1.123:8164
 江西卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.123:8164
+江西卫视,http://www.yyf1991.top:9999/rtp/233.18.204.95:5140
 江西卫视,http://emby.xlangnan.cn:10316/rtp/239.254.201.12:6290
-江西卫视,http://server.juzhijian.com:8822/rtp/239.16.20.89:10890
+江西卫视,http://home.amucn.net:8800/rtp/239.49.8.111:8000
 江西卫视,http://www.wjyu.top:4022/rtp/233.18.204.95:5140
-江西卫视,http://sdray.gicp.net:8822/rtp/239.16.20.89:10890
+江西卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.219:5146
+江西卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.95:5140
+江西卫视,http://server.juzhijian.com:8822/rtp/239.16.20.89:10890
 江西卫视,http://0000505.xyz:8888/rtp/239.76.252.225:9000
 江西卫视,http://0000505.xyz:8888/rtp/239.76.245.225:1234
-江西卫视,http://nas.lyfkai.cn:19999/rtp/239.69.1.126:10394
+江西卫视,http://sdray.gicp.net:8822/rtp/239.16.20.89:10890
 江西卫视,http://www.rongrong.me:14022/rtp/233.18.204.95:5140
-江西卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.95:5140
-江西卫视,http://home.amucn.net:8800/rtp/239.49.8.111:8000
-江西卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.111:8000
-江西卫视,http://8.134.101.151/jiangxi
-江西卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.89:10890
-江西卫视,http://222.169.85.8:9901/tsfile/live/0138_1.m3u8
-江西卫视,http://222.169.85.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-广东卫视,http://hiliu.myds.me:18088/rtp/239.254.96.140:8914
+江西卫视,http://joyznm.i234.me:20000/rtp/239.3.1.123:8164
+江西卫视,http://36.136.38.87:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+江西卫视,http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
+广东卫视,http://104.152.209.49:8181/720p/gdws.m3u8
+广东卫视,http://8.134.101.151/guangdong
+广东卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.13:9422
 广东卫视,http://www.sjwyp.com:4022/rtp/239.254.200.56:8048
-广东卫视,http://joyznm.i234.me:20000/rtp/239.3.1.142:8048
 广东卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.142:8048
+广东卫视,http://www.yyf1991.top:9999/rtp/233.18.204.88:5140
 广东卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.56:8048
-广东卫视,http://server.juzhijian.com:8822/rtp/239.16.20.98:10980
+广东卫视,http://home.amucn.net:8800/rtp/239.49.8.13:9422
 广东卫视,http://www.wjyu.top:4022/rtp/233.18.204.88:5140
-广东卫视,http://sdray.gicp.net:8822/rtp/239.16.20.98:10980
+广东卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.84:5146
+广东卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.88:5140
+广东卫视,http://server.juzhijian.com:8822/rtp/239.16.20.98:10980
 广东卫视,http://0000505.xyz:8888/rtp/239.76.252.189:9000
 广东卫视,http://0000505.xyz:8888/rtp/239.76.245.189:1234
-广东卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.140:8914
+广东卫视,http://sdray.gicp.net:8822/rtp/239.16.20.98:10980
 广东卫视,http://www.rongrong.me:14022/rtp/233.18.204.88:5140
-广东卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.88:5140
-广东卫视,http://home.amucn.net:8800/rtp/239.49.8.13:9422
-广东卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.13:9422
-广东卫视,http://8.134.101.151/guangdong
-广东卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.98:10980
-广东卫视,http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-广东卫视,http://222.169.85.8:9901/tsfile/live/0125_1.m3u8
-广西卫视,http://iptv.xxika.net:8188/rtp/239.77.0.139:5146
-广西卫视,http://119.39.9.8:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
-广西卫视,http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-广西卫视,http://hiliu.myds.me:18088/rtp/239.69.1.191:10788
+广东卫视,http://joyznm.i234.me:20000/rtp/239.3.1.142:8048
+广西卫视,http://192.151.150.154/live/gxwshd.m3u8
+广西卫视,http://8.134.101.151/guangxi
+广西卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.10:8000
 广西卫视,http://www.taoli.website:23234/rtp/239.3.1.39:8300
 广西卫视,http://www.sjwyp.com:4022/rtp/239.254.200.80:8300
-广西卫视,http://joyznm.i234.me:20000/rtp/239.3.1.39:8300
+广西卫视,http://iptv.xxika.net:8188/rtp/239.77.0.139:5146
 广西卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.39:8300
-广西卫视,http://server.juzhijian.com:8822/rtp/239.16.20.84:10840
-广西卫视,http://www.wjyu.top:4022/rtp/233.18.204.107:5140
-广西卫视,http://sdray.gicp.net:8822/rtp/239.16.20.84:10840
-广西卫视,http://0000505.xyz:8888/rtp/239.76.254.54:9000
-广西卫视,http://nas.lyfkai.cn:19999/rtp/239.69.1.191:10788
-广西卫视,http://www.rongrong.me:14022/rtp/233.18.204.107:5140
-广西卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.107:5140
+广西卫视,http://www.yyf1991.top:9999/rtp/233.18.204.107:5140
 广西卫视,http://home.amucn.net:8800/rtp/239.49.8.10:8000
-广西卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.10:8000
-广西卫视,http://8.134.101.151/guangxi
-广西卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.84:10840
-广西卫视,http://222.169.85.8:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-广西卫视,http://222.169.85.8:9901/tsfile/live/0113_1.m3u8
+广西卫视,http://www.wjyu.top:4022/rtp/233.18.204.107:5140
+广西卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.139:5146
+广西卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.107:5140
+广西卫视,http://server.juzhijian.com:8822/rtp/239.16.20.84:10840
+广西卫视,http://0000505.xyz:8888/rtp/239.76.254.54:9000
+广西卫视,http://sdray.gicp.net:8822/rtp/239.16.20.84:10840
+广西卫视,http://www.rongrong.me:14022/rtp/233.18.204.107:5140
+广西卫视,http://joyznm.i234.me:20000/rtp/239.3.1.39:8300
+广西卫视,http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+广西卫视,http://119.39.9.8:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
+安徽卫视,http://104.152.209.49:8181/720p/ahws.m3u8
 安徽卫视,http://8.134.101.151/anhui
-安徽卫视,http://222.169.85.8:9901/tsfile/live/0130_1.m3u8
+浙江卫视,http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
+浙江卫视,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+浙江卫视,http://8.134.101.151/zhejiang
+浙江卫视,http://8.134.101.151/zjws4k
 浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-浙江卫视,http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
-浙江卫视,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
-浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
-浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-浙江卫视,http://hiliu.myds.me:18088/rtp/239.254.96.143:8932
+浙江卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.20:9618
 浙江卫视,http://www.sjwyp.com:4022/rtp/239.254.200.53:8036
-浙江卫视,http://home.scanflove.com:7788/rtp/235.254.198.63:1528
-浙江卫视,http://joyznm.i234.me:20000/rtp/239.3.1.137:8036
 浙江卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.137:8036
+浙江卫视,http://www.yyf1991.top:9999/rtp/233.18.204.84:5140
 浙江卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.53:8036
-浙江卫视,http://server.juzhijian.com:8822/rtp/239.16.20.71:10710
+浙江卫视,http://home.amucn.net:8800/rtp/239.49.8.20:9618
 浙江卫视,http://www.wjyu.top:4022/rtp/233.18.204.84:5140
-浙江卫视,http://sdray.gicp.net:8822/rtp/239.16.20.71:10710
+浙江卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.89:5146
+浙江卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.84:5140
+浙江卫视,http://server.juzhijian.com:8822/rtp/239.16.20.71:10710
 浙江卫视,http://0000505.xyz:8888/rtp/239.76.246.182:1234
 浙江卫视,http://0000505.xyz:8888/rtp/239.76.253.182:9000
-浙江卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.143:8932
+浙江卫视,http://sdray.gicp.net:8822/rtp/239.16.20.71:10710
 浙江卫视,http://www.rongrong.me:14022/rtp/233.18.204.84:5140
-浙江卫视,https://bd-xwl.cztv.com/live/channel4k2160p.m3u8
-浙江卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.84:5140
-浙江卫视,http://home.amucn.net:8800/rtp/239.49.8.20:9618
-浙江卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.20:9618
-浙江卫视,http://8.134.101.151/zhejiang
-浙江卫视,http://8.134.101.151/zjws4k
-浙江卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.71:10710
-浙江卫视,http://222.169.85.8:9901/tsfile/live/0019_1.m3u8
+浙江卫视,http://home.scanflove.com:7788/rtp/235.254.198.63:1528
+浙江卫视,http://joyznm.i234.me:20000/rtp/239.3.1.137:8036
+东南卫视,http://8.134.101.151/dongnan
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-东南卫视,http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-东南卫视,http://hiliu.myds.me:18088/rtp/239.69.1.108:10286
+东南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.112:8000
 东南卫视,http://www.sjwyp.com:4022/rtp/239.254.201.13:6291
-东南卫视,http://home.scanflove.com:7788/rtp/235.254.198.129:7980
-东南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.156:8148
 东南卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.156:8148
+东南卫视,http://www.yyf1991.top:9999/rtp/233.18.204.94:5140
 东南卫视,http://emby.xlangnan.cn:10316/rtp/239.254.201.13:6291
-东南卫视,http://server.juzhijian.com:8822/rtp/239.16.20.82:10820
+东南卫视,http://home.amucn.net:8800/rtp/239.49.8.112:8000
 东南卫视,http://www.wjyu.top:4022/rtp/233.18.204.94:5140
-东南卫视,http://sdray.gicp.net:8822/rtp/239.16.20.82:10820
+东南卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.146:5146
+东南卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.94:5140
+东南卫视,http://server.juzhijian.com:8822/rtp/239.16.20.82:10820
 东南卫视,http://0000505.xyz:8888/rtp/239.76.245.190:1234
 东南卫视,http://0000505.xyz:8888/rtp/239.76.252.190:9000
-东南卫视,http://nas.lyfkai.cn:19999/rtp/239.69.1.108:10286
+东南卫视,http://sdray.gicp.net:8822/rtp/239.16.20.82:10820
 东南卫视,http://www.rongrong.me:14022/rtp/233.18.204.94:5140
-东南卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.94:5140
-东南卫视,http://home.amucn.net:8800/rtp/239.49.8.112:8000
-东南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.112:8000
-东南卫视,http://8.134.101.151/dongnan
-东南卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.82:10820
-海南卫视,http://iptv.xxika.net:8188/rtp/239.253.43.35:5146
-海南卫视,http://hiliu.myds.me:18088/rtp/239.69.1.151:10542
+东南卫视,http://home.scanflove.com:7788/rtp/235.254.198.129:7980
+东南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.156:8148
+东南卫视,http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+海南卫视,http://8.134.101.151/hainan
+海南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.83:8000
 海南卫视,http://www.sjwyp.com:4022/rtp/239.254.201.125:6288
-海南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.45:8304
+海南卫视,http://iptv.xxika.net:8188/rtp/239.253.43.35:5146
 海南卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.45:8304
+海南卫视,http://home.amucn.net:8800/rtp/239.49.8.83:8000
+海南卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.35:5146
 海南卫视,http://server.juzhijian.com:8822/rtp/239.16.20.97:10970
 海南卫视,http://sdray.gicp.net:8822/rtp/239.16.20.97:10970
-海南卫视,http://nas.lyfkai.cn:19999/rtp/239.69.1.151:10542
-海南卫视,http://home.amucn.net:8800/rtp/239.49.8.83:8000
-海南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.83:8000
-海南卫视,http://8.134.101.151/hainan
-海南卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.97:10970
-云南卫视,http://119.39.9.8:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
-云南卫视,http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+海南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.45:8304
+云南卫视,http://192.151.150.154/live/ynwshd.m3u8
 云南卫视,http://8.134.101.151/yunnan
-云南卫视,http://222.169.85.8:9901/tsfile/live/0119_1.m3u8
-云南卫视,http://222.169.85.8:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-贵州卫视,http://36.136.38.87:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+云南卫视,http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+云南卫视,http://119.39.9.8:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
+贵州卫视,http://192.151.150.154/live/gzwshd.m3u8
 贵州卫视,http://8.134.101.151/guizhou
-贵州卫视,http://222.169.85.8:9901/tsfile/live/0120_1.m3u8
-贵州卫视,http://222.169.85.8:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-四川卫视,http://iptv.xxika.net:8188/rtp/239.77.0.159:5146
-四川卫视,http://119.39.9.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
-四川卫视,http://hiliu.myds.me:18088/rtp/239.69.1.169:10650
+贵州卫视,http://36.136.38.87:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+四川卫视,http://8.134.101.151/sichuan
+四川卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.110:8000
 四川卫视,http://www.taoli.website:23234/rtp/239.3.1.29:8288
 四川卫视,http://www.sjwyp.com:4022/rtp/239.254.200.202:6325
-四川卫视,http://joyznm.i234.me:20000/rtp/239.3.1.29:8288
+四川卫视,http://iptv.xxika.net:8188/rtp/239.77.0.159:5146
 四川卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.29:8288
 四川卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.202:6325
-四川卫视,http://server.juzhijian.com:8822/rtp/239.16.20.86:10860
-四川卫视,http://sdray.gicp.net:8822/rtp/239.16.20.86:10860
 四川卫视,http://yanshifen.top:8889/rtp/239.77.0.159:5146
+四川卫视,http://home.amucn.net:8800/rtp/239.49.8.110:8000
+四川卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.159:5146
+四川卫视,http://server.juzhijian.com:8822/rtp/239.16.20.86:10860
 四川卫视,http://0000505.xyz:8888/rtp/239.76.253.91:9000
 四川卫视,http://0000505.xyz:8888/rtp/239.76.246.91:1234
-四川卫视,http://nas.lyfkai.cn:19999/rtp/239.69.1.169:10650
-四川卫视,http://home.amucn.net:8800/rtp/239.49.8.110:8000
-四川卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.110:8000
-四川卫视,http://8.134.101.151/sichuan
-四川卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.86:10860
-四川卫视,http://222.169.85.8:9901/tsfile/live/0123_1.m3u8
-四川卫视,http://222.169.85.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-青海卫视,https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
+四川卫视,http://sdray.gicp.net:8822/rtp/239.16.20.86:10860
+四川卫视,http://joyznm.i234.me:20000/rtp/239.3.1.29:8288
+四川卫视,http://119.39.9.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 青海卫视,http://8.134.101.151/qinghai
 青海卫视,http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
+陕西卫视,http://192.151.150.154/live/snwshd.m3u8
 陕西卫视,http://8.134.101.151/shaanxi
-陕西卫视,http://222.169.85.8:9901/tsfile/live/0136_1.m3u8
-陕西卫视,http://222.169.85.8:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-甘肃卫视,http://119.39.9.8:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0
 甘肃卫视,http://8.134.101.151/gansu
+甘肃卫视,http://119.39.9.8:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0
 甘肃卫视,http://120.238.84.45:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-宁夏卫视,http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
+宁夏卫视,http://192.151.150.154/live/nxws.m3u8
 宁夏卫视,http://8.134.101.151/ningxia
-宁夏卫视,http://222.169.85.8:9901/tsfile/live/0112_1.m3u8
-内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-内蒙古卫视,http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
+宁夏卫视,http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
 内蒙古卫视,http://8.134.101.151/neimenggu
 内蒙古卫视,http://8.134.101.151/nmgws-1
-新疆卫视,http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
-新疆卫视,http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
+内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+内蒙古卫视,http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
 新疆卫视,http://8.134.101.151/xinjiang
-新疆卫视,http://222.169.85.8:9901/tsfile/live/0110_1.m3u8
-新疆卫视,http://222.169.85.8:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+新疆卫视,http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 新疆卫视,http://live.wjyanghu.com/live/CH1.m3u8
-西藏卫视,http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
+新疆卫视,http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
 西藏卫视,http://8.134.101.151/xizang
+西藏卫视,http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
 凤凰卫视,http://122.152.202.33/s/81a8a44f/index.m3u8?id=15
 香港卫视,http://8.134.101.151/hks
-深圳卫视,http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
-深圳卫视,http://hiliu.myds.me:18088/rtp/239.254.96.137:8896
+深圳卫视,http://104.152.209.49:8181/720p/szws.m3u8
+深圳卫视,http://8.134.101.151/shenzhen
+深圳卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.15:9430
 深圳卫视,http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 深圳卫视,http://www.sjwyp.com:4022/rtp/239.254.200.50:8020
-深圳卫视,http://home.scanflove.com:7788/rtp/235.254.198.71:1560
-深圳卫视,http://joyznm.i234.me:20000/rtp/239.3.1.134:8020
 深圳卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.134:8020
 深圳卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.50:8020
-深圳卫视,http://server.juzhijian.com:8822/rtp/239.16.20.77:10770
+深圳卫视,http://home.amucn.net:8800/rtp/239.49.8.15:9430
 深圳卫视,http://www.wjyu.top:4022/rtp/233.18.204.89:5140
-深圳卫视,http://sdray.gicp.net:8822/rtp/239.16.20.77:10770
+深圳卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.92:5146
+深圳卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.89:5140
+深圳卫视,http://server.juzhijian.com:8822/rtp/239.16.20.77:10770
 深圳卫视,http://0000505.xyz:8888/rtp/239.76.246.188:1234
 深圳卫视,http://0000505.xyz:8888/rtp/239.76.253.188:9000
-深圳卫视,http://nas.lyfkai.cn:19999/rtp/239.254.96.137:8896
+深圳卫视,http://sdray.gicp.net:8822/rtp/239.16.20.77:10770
 深圳卫视,http://www.rongrong.me:14022/rtp/233.18.204.89:5140
-深圳卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.89:5140
-深圳卫视,http://home.amucn.net:8800/rtp/239.49.8.15:9430
-深圳卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.15:9430
-深圳卫视,http://8.134.101.151/shenzhen
-深圳卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.77:10770
+深圳卫视,http://home.scanflove.com:7788/rtp/235.254.198.71:1560
+深圳卫视,http://joyznm.i234.me:20000/rtp/239.3.1.134:8020
+深圳卫视,http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
 深圳卫视,http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
-深圳卫视,http://222.169.85.8:9901/tsfile/live/0126_1.m3u8
+厦门卫视,http://192.151.150.154/live/xmws.m3u8
 厦门卫视,http://8.134.101.151/xiamen
 三沙卫视,http://8.134.101.151/sansha
 大湾区卫视,http://36.136.38.87:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-兵团卫视,http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0
 兵团卫视,http://8.134.101.151/bingtuan
 兵团卫视,http://120.238.84.45:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
-延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+兵团卫视,http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0
 延边卫视,http://8.134.101.151/yanbian
 延边卫视,http://8.134.101.151/ybws-1
+延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 安多卫视,http://8.134.101.151/anduo
 康巴卫视,http://8.134.101.151/kangba
 农林卫视,http://8.134.101.151/nonglin
 精品频道,#genre#
 NewTV频道,#genre#
+动作电影,http://live.metshop.top/huya/11602077?cdn=alicdn
+动作电影,http://tv.zimtv.cn/tv/player/api/huya.php?id=11602077
 少儿频道,#genre#
 浙江少儿,http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
-浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 浙江少儿,http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 哈哈炫动,http://8.134.101.151/xuandong
 金鹰卡通,http://8.134.101.151/jinying
 卡酷少儿,http://8.134.101.151/kaku
+优漫卡通,http://t.061899.xyz/tl/tl.php?id=ymkt
 优漫卡通,http://8.134.101.151/ymkt
 影视频道,#genre#
+CHC家庭影院,http://192.151.150.154/live/chcjt.m3u8
 浙江影视,https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?
 内蒙频道,#genre#
 内蒙农牧,http://play1-qk.nmtv.cn:80/live/1686561299036179.m3u8
 综艺轮播,#genre#
 春晚联欢,#genre#
 影视轮播,#genre#
+邱淑贞,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352949
 三国演义,https://live.ottiptv.cc/huya/11602081
+三国演义,https://live.metshop.top/huya/11602081
 水浒传,http://live.ottiptv.cc/huya/26355860
 水浒传,https://live.ottiptv.cc/yy/1353873252
